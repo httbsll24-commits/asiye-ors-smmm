@@ -2,9 +2,9 @@
 
 ## Hero ve telefon menüsü revizyonu — 28 Kasım 2026
 
-**Durum: DEVAM EDİYOR — F3-13 DOĞRULAMASI BEKLENİYOR.** Kullanıcının yeni isteği mevcut Faz 3'e eklendi: hero fotoğrafı ve temsili görsel açıklaması kaldırılarak beyaz/açık mavi geçişli, ince geometrili CSS arka planı kullanılır; başlık, metin, düğmeler, yerleşim ve bilgi paneli korunur. Telefon görünümünde (`48rem` altı) hamburger menü kararı, 18 Kasım'daki görünür yatay mobil menü tercihinin yerini alır. Eski karar ve teslim kayıtları tarihsel olarak korunur; masaüstü menüsü ve yapışkan başlık devam eder.
+**Durum: DEVAM EDİYOR — F3-13 SON BUILD SONUCU BEKLENİYOR.** Kullanıcının yeni isteği mevcut Faz 3'te uygulandı: hero fotoğrafı ve temsili görsel açıklaması kaldırılarak beyaz/açık mavi geçişli, ince geometrili CSS arka planı kullanıldı; başlık, metin, düğmeler, yerleşim ve bilgi paneli korundu. Telefon görünümünde (`48rem` altı) hamburger menü kararı, 18 Kasım'daki görünür yatay mobil menü tercihinin yerini alır. Eski karar ve teslim kayıtları tarihsel olarak korunur; masaüstü menüsü ve yapışkan başlık devam eder.
 
-Dosyalar, doğrulama planı ve açık işler [28 Kasım hero ve mobil menü revizyon raporunda](FAZ-03-HERO-MOBIL-MENU-REVIZYON.md) kayıtlıdır. Bu revizyonun otomatik ve gerçek tarayıcı sonuçları henüz kaydedilmedi; aşağıdaki 18–19 Kasım sonuçları yeni değişikliklerin kanıtı değildir. F3-03 ve F3-06 açık, Faz 3 **DEVAM EDİYOR**; Faz 4/Faz 5 için genel geçiş onayı yoktur.
+Yeni kaynaklarda **28 Kasım'da yeniden çalıştırılan 53/53 test**, tip kontrolü ve tam/hedefli lint geçti. Gerçek tarayıcıda sekiz genişlikte taşma, telefon dialogu/odak/bağlantı davranışları ve dört masaüstü genişliğinde önceki Header/hero içerik ölçüleri doğrulandı. Production build sonucu bekleniyor. Dosyalar, ekran görüntüleri ve test sınırları [28 Kasım hero ve mobil menü revizyon raporunda](FAZ-03-HERO-MOBIL-MENU-REVIZYON.md) kayıtlıdır. Aşağıdaki 18–19 Kasım sonuçları yeni değişikliklerin kanıtı değildir. F3-03 ve F3-06 açık, Faz 3 **DEVAM EDİYOR**; Faz 4/Faz 5 için genel geçiş onayı yoktur.
 
 ## Takvim düzeltmesi — 19 Kasım uygulaması, 28 Kasım rapor kaydı
 
