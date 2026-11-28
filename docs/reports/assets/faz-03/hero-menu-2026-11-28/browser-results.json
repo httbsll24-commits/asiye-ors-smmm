@@ -1,0 +1,1422 @@
+{
+  "date": "2026-11-28T06:35:57.613Z",
+  "preview": "http://127.0.0.1:3000/",
+  "desktopBaseline": [
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 256,
+        "x": 24,
+        "y": 34
+      },
+      "cta": {
+        "height": 44,
+        "width": 140.27500915527344,
+        "x": 588.5250244140625,
+        "y": 34.150001525878906
+      },
+      "header": {
+        "height": 144.3000030517578,
+        "width": 752.7999877929688,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 681.1500244140625,
+        "width": 752.7999877929688,
+        "x": 0,
+        "y": 144.3000030517578
+      },
+      "heroHeading": {
+        "height": 122.4749984741211,
+        "width": 317.6750183105469,
+        "x": 24,
+        "y": 290.3125
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 24,
+            "y": 78.30000305175781
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 95.0625,
+            "y": 78.30000305175781
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 160.9499969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 228.1374969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 298.76251220703125,
+            "y": 78.30000305175781
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 384.2124938964844,
+            "y": 78.30000305175781
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 452.5625,
+            "y": 78.30000305175781
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 541.6500244140625,
+            "y": 78.30000305175781
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 704.7999877929688,
+        "x": 24,
+        "y": 78.30000305175781
+      },
+      "panel": {
+        "height": 641.1500244140625,
+        "width": 351.125,
+        "x": 377.6750183105469,
+        "y": 164.3000030517578
+      },
+      "width": 768
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 256,
+        "x": 32,
+        "y": 34
+      },
+      "cta": {
+        "height": 44,
+        "width": 140.27500915527344,
+        "x": 836.5250244140625,
+        "y": 34.150001525878906
+      },
+      "header": {
+        "height": 144.3000030517578,
+        "width": 1008.7999877929688,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 585.1500244140625,
+        "width": 1008.7999877929688,
+        "x": 0,
+        "y": 144.3000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 424.0750122070313,
+        "x": 32,
+        "y": 283.2250061035156
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 32,
+            "y": 78.30000305175781
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 103.0625,
+            "y": 78.30000305175781
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 168.9499969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 236.1374969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 306.76251220703125,
+            "y": 78.30000305175781
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 392.2124938964844,
+            "y": 78.30000305175781
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 460.5625,
+            "y": 78.30000305175781
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 549.6500244140625,
+            "y": 78.30000305175781
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 944.7999877929688,
+        "x": 32,
+        "y": 78.30000305175781
+      },
+      "panel": {
+        "height": 549.9500122070312,
+        "width": 468.7124938964844,
+        "x": 508.0750122070313,
+        "y": 161.90000915527344
+      },
+      "width": 1024
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 200,
+        "x": 88.4000015258789,
+        "y": 35.85000228881836
+      },
+      "cta": {
+        "height": 44,
+        "width": 136.27500915527344,
+        "x": 1040.125,
+        "y": 36
+      },
+      "header": {
+        "height": 90.8000030517578,
+        "width": 1264.800048828125,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 559.0499877929688,
+        "width": 1264.800048828125,
+        "x": 0,
+        "y": 90.8000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 464,
+        "x": 88.4000015258789,
+        "y": 216.6750030517578
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 459.875,
+            "y": 36
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 530.9375,
+            "y": 36
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 596.8250122070312,
+            "y": 36
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 664.0125122070312,
+            "y": 36
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 734.6375122070312,
+            "y": 36
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 820.0875244140625,
+            "y": 36
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 888.4375,
+            "y": 36
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 977.5250244140624,
+            "y": 36
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 727.7250366210938,
+        "x": 300.3999938964844,
+        "y": 36
+      },
+      "panel": {
+        "height": 523.8500366210938,
+        "width": 543.8875122070312,
+        "x": 632.5,
+        "y": 108.4000015258789
+      },
+      "width": 1280
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 200,
+        "x": 168.40000915527344,
+        "y": 35.85000228881836
+      },
+      "cta": {
+        "height": 44,
+        "width": 136.27500915527344,
+        "x": 1120.125,
+        "y": 36
+      },
+      "header": {
+        "height": 90.8000030517578,
+        "width": 1424.800048828125,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 559.0499877929688,
+        "width": 1424.800048828125,
+        "x": 0,
+        "y": 90.8000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 464,
+        "x": 168.40000915527344,
+        "y": 216.6750030517578
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 539.875,
+            "y": 36
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 610.9375,
+            "y": 36
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 676.8250122070312,
+            "y": 36
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 744.0125122070312,
+            "y": 36
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 814.6375122070312,
+            "y": 36
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 900.0875244140625,
+            "y": 36
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 968.4375,
+            "y": 36
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 1057.5250244140625,
+            "y": 36
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 727.7250366210938,
+        "x": 380.3999938964844,
+        "y": 36
+      },
+      "panel": {
+        "height": 523.8500366210938,
+        "width": 543.8875122070312,
+        "x": 712.5,
+        "y": 108.4000015258789
+      },
+      "width": 1440
+    }
+  ],
+  "desktopAfter": [
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 256,
+        "x": 24,
+        "y": 34
+      },
+      "cta": {
+        "height": 44,
+        "width": 140.27500915527344,
+        "x": 588.5250244140625,
+        "y": 34.150001525878906
+      },
+      "header": {
+        "height": 144.3000030517578,
+        "width": 752.7999877929688,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 681.1500244140625,
+        "width": 752.7999877929688,
+        "x": 0,
+        "y": 144.3000030517578
+      },
+      "heroHeading": {
+        "height": 122.4749984741211,
+        "width": 317.6750183105469,
+        "x": 24,
+        "y": 290.3125
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 24,
+            "y": 78.30000305175781
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 95.0625,
+            "y": 78.30000305175781
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 160.9499969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 228.1374969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 298.76251220703125,
+            "y": 78.30000305175781
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 384.2124938964844,
+            "y": 78.30000305175781
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 452.5625,
+            "y": 78.30000305175781
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 541.6500244140625,
+            "y": 78.30000305175781
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 704.7999877929688,
+        "x": 24,
+        "y": 78.30000305175781
+      },
+      "panel": {
+        "height": 641.1500244140625,
+        "width": 351.125,
+        "x": 377.6750183105469,
+        "y": 164.3000030517578
+      },
+      "width": 768
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 256,
+        "x": 32,
+        "y": 34
+      },
+      "cta": {
+        "height": 44,
+        "width": 140.27500915527344,
+        "x": 836.5250244140625,
+        "y": 34.150001525878906
+      },
+      "header": {
+        "height": 144.3000030517578,
+        "width": 1008.7999877929688,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 585.1500244140625,
+        "width": 1008.7999877929688,
+        "x": 0,
+        "y": 144.3000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 424.0750122070313,
+        "x": 32,
+        "y": 283.2250061035156
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 32,
+            "y": 78.30000305175781
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 103.0625,
+            "y": 78.30000305175781
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 168.9499969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 236.1374969482422,
+            "y": 78.30000305175781
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 306.76251220703125,
+            "y": 78.30000305175781
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 392.2124938964844,
+            "y": 78.30000305175781
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 460.5625,
+            "y": 78.30000305175781
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 549.6500244140625,
+            "y": 78.30000305175781
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 944.7999877929688,
+        "x": 32,
+        "y": 78.30000305175781
+      },
+      "panel": {
+        "height": 549.9500122070312,
+        "width": 468.7124938964844,
+        "x": 508.0750122070313,
+        "y": 161.90000915527344
+      },
+      "width": 1024
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 200,
+        "x": 88.4000015258789,
+        "y": 35.85000228881836
+      },
+      "cta": {
+        "height": 44,
+        "width": 136.27500915527344,
+        "x": 1040.125,
+        "y": 36
+      },
+      "header": {
+        "height": 90.8000030517578,
+        "width": 1264.800048828125,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 559.0499877929688,
+        "width": 1264.800048828125,
+        "x": 0,
+        "y": 90.8000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 464,
+        "x": 88.4000015258789,
+        "y": 216.6750030517578
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 459.875,
+            "y": 36
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 530.9375,
+            "y": 36
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 596.8250122070312,
+            "y": 36
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 664.0125122070312,
+            "y": 36
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 734.6375122070312,
+            "y": 36
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 820.0875244140625,
+            "y": 36
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 888.4375,
+            "y": 36
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 977.5250244140624,
+            "y": 36
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 727.7250366210938,
+        "x": 300.3999938964844,
+        "y": 36
+      },
+      "panel": {
+        "height": 523.8500366210938,
+        "width": 543.8875122070312,
+        "x": 632.5,
+        "y": 108.4000015258789
+      },
+      "width": 1280
+    },
+    {
+      "brand": {
+        "height": 44.29999923706055,
+        "width": 200,
+        "x": 168.40000915527344,
+        "y": 35.85000228881836
+      },
+      "cta": {
+        "height": 44,
+        "width": 136.27500915527344,
+        "x": 1120.125,
+        "y": 36
+      },
+      "header": {
+        "height": 90.8000030517578,
+        "width": 1424.800048828125,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 559.0499877929688,
+        "width": 1424.800048828125,
+        "x": 0,
+        "y": 90.8000030517578
+      },
+      "heroHeading": {
+        "height": 136.08750915527344,
+        "width": 464,
+        "x": 168.40000915527344,
+        "y": 216.6750030517578
+      },
+      "links": [
+        {
+          "color": "rgb(22, 58, 112)",
+          "fontSize": "12px",
+          "href": "/",
+          "rect": {
+            "height": 44,
+            "width": 69.0625,
+            "x": 539.875,
+            "y": 36
+          },
+          "text": "Ana Sayfa"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hakkimizda",
+          "rect": {
+            "height": 44,
+            "width": 63.88750076293945,
+            "x": 610.9375,
+            "y": 36
+          },
+          "text": "Kurumsal"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/hizmetler",
+          "rect": {
+            "height": 44,
+            "width": 65.1875,
+            "x": 676.8250122070312,
+            "y": 36
+          },
+          "text": "Hizmetler"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#neden-biz",
+          "rect": {
+            "height": 44,
+            "width": 68.625,
+            "x": 744.0125122070312,
+            "y": 36
+          },
+          "text": "Neden Biz"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#bilgi-merkezi",
+          "rect": {
+            "height": 44,
+            "width": 83.45000457763672,
+            "x": 814.6375122070312,
+            "y": 36
+          },
+          "text": "Bilgi Merkezi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#duyurular",
+          "rect": {
+            "height": 44,
+            "width": 66.3499984741211,
+            "x": 900.0875244140625,
+            "y": 36
+          },
+          "text": "Duyurular"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "/vergi-takvimi",
+          "rect": {
+            "height": 44,
+            "width": 87.0875015258789,
+            "x": 968.4375,
+            "y": 36
+          },
+          "text": "Vergi Takvimi"
+        },
+        {
+          "color": "rgb(31, 45, 61)",
+          "fontSize": "12px",
+          "href": "#iletisim",
+          "rect": {
+            "height": 44,
+            "width": 50.60000228881836,
+            "x": 1057.5250244140625,
+            "y": 36
+          },
+          "text": "İletişim"
+        }
+      ],
+      "nav": {
+        "height": 44,
+        "width": 727.7250366210938,
+        "x": 380.3999938964844,
+        "y": 36
+      },
+      "panel": {
+        "height": 523.8500366210938,
+        "width": 543.8875122070312,
+        "x": 712.5,
+        "y": 108.4000015258789
+      },
+      "width": 1440
+    }
+  ],
+  "desktopComparison": [
+    {
+      "width": 768,
+      "unchanged": true
+    },
+    {
+      "width": 1024,
+      "unchanged": true
+    },
+    {
+      "width": 1280,
+      "unchanged": true
+    },
+    {
+      "width": 1440,
+      "unchanged": true
+    }
+  ],
+  "responsive": [
+    {
+      "brandHeight": 44,
+      "desktopDisplay": "none",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 320,
+      "toggleDisplay": "inline-flex",
+      "toggleHeight": 44,
+      "toggleWidth": 44,
+      "width": 320
+    },
+    {
+      "brandHeight": 44,
+      "desktopDisplay": "none",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 360,
+      "toggleDisplay": "inline-flex",
+      "toggleHeight": 44,
+      "toggleWidth": 44,
+      "width": 375
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "none",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 625,
+      "toggleDisplay": "inline-flex",
+      "toggleHeight": 44,
+      "toggleWidth": 44,
+      "width": 640
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "none",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 752,
+      "toggleDisplay": "inline-flex",
+      "toggleHeight": 44,
+      "toggleWidth": 44,
+      "width": 767
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "block",
+      "dialogOpen": false,
+      "headerHeight": 144.3000030517578,
+      "heroImages": 0,
+      "hintDisplay": "block",
+      "overflow": false,
+      "scrollWidth": 753,
+      "toggleDisplay": "none",
+      "toggleHeight": 0,
+      "toggleWidth": 0,
+      "width": 768
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "block",
+      "dialogOpen": false,
+      "headerHeight": 144.3000030517578,
+      "heroImages": 0,
+      "hintDisplay": "block",
+      "overflow": false,
+      "scrollWidth": 1009,
+      "toggleDisplay": "none",
+      "toggleHeight": 0,
+      "toggleWidth": 0,
+      "width": 1024
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "block",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 1265,
+      "toggleDisplay": "none",
+      "toggleHeight": 0,
+      "toggleWidth": 0,
+      "width": 1280
+    },
+    {
+      "brandHeight": 44.29999923706055,
+      "desktopDisplay": "block",
+      "dialogOpen": false,
+      "headerHeight": 90.8000030517578,
+      "heroImages": 0,
+      "hintDisplay": "none",
+      "overflow": false,
+      "scrollWidth": 1425,
+      "toggleDisplay": "none",
+      "toggleHeight": 0,
+      "toggleWidth": 0,
+      "width": 1440
+    }
+  ],
+  "open": {
+    "bodyOverflow": "hidden",
+    "drawerWidth": 360,
+    "expanded": "true",
+    "focusId": "mobile-navigation-close",
+    "links": [
+      {
+        "height": 60,
+        "href": "/",
+        "text": "Ana Sayfa"
+      },
+      {
+        "height": 60,
+        "href": "/hakkimizda",
+        "text": "Kurumsal"
+      },
+      {
+        "height": 60,
+        "href": "/hizmetler",
+        "text": "Hizmetler"
+      },
+      {
+        "height": 60,
+        "href": "#neden-biz",
+        "text": "Neden Biz"
+      },
+      {
+        "height": 60,
+        "href": "#bilgi-merkezi",
+        "text": "Bilgi Merkezi"
+      },
+      {
+        "height": 60,
+        "href": "#duyurular",
+        "text": "Duyurular"
+      },
+      {
+        "height": 60,
+        "href": "/vergi-takvimi",
+        "text": "Vergi Takvimi"
+      },
+      {
+        "height": 60,
+        "href": "#iletisim",
+        "text": "İletişim"
+      }
+    ],
+    "open": true,
+    "viewport": 375
+  },
+  "reverseTab": {
+    "id": "",
+    "inside": true,
+    "text": "İletişim"
+  },
+  "forwardTab": {
+    "id": "mobile-navigation-close",
+    "inside": true
+  },
+  "escape": {
+    "bodyOverflow": "visible",
+    "focusId": "mobile-navigation-toggle",
+    "open": false
+  },
+  "resizeToDesktop": {
+    "bodyOverflow": "visible",
+    "expanded": "false",
+    "focusHref": "/",
+    "inDesktopNav": true,
+    "open": false,
+    "width": 768
+  },
+  "resizeToPhone": {
+    "focusId": "mobile-navigation-toggle",
+    "navDisplay": "none",
+    "toggleVisible": "inline-flex",
+    "width": 767
+  },
+  "backdrop": {
+    "bodyOverflow": "visible",
+    "focusId": "mobile-navigation-toggle",
+    "open": false
+  },
+  "interior": {
+    "bodyOverflow": "visible",
+    "contactHref": "/#iletisim",
+    "open": false,
+    "path": "/hakkimizda"
+  },
+  "crossPageHash": {
+    "hash": "#neden-biz",
+    "open": false,
+    "path": "/"
+  },
+  "samePageHash": {
+    "bodyOverflow": "visible",
+    "expanded": "false",
+    "focusId": "bilgi-merkezi",
+    "hash": "#bilgi-merkezi",
+    "headerBottom": 90.8000030517578,
+    "open": false,
+    "targetTop": 176.2624969482422
+  },
+  "closeButton": {
+    "bodyOverflow": "visible",
+    "focusId": "mobile-navigation-toggle",
+    "open": false
+  },
+  "openerFocus": {
+    "focus": true,
+    "height": 44,
+    "outline": "solid",
+    "visible": true,
+    "width": 44
+  },
+  "shortScreen": {
+    "bodyOverflow": "hidden",
+    "drawerHeight": 568,
+    "drawerScrollHeight": 679,
+    "drawerScrollTop": 111.1999969482422,
+    "focusedLinkWithinViewport": true,
+    "focusedText": "İletişim",
+    "height": 568,
+    "pageOverflow": false,
+    "width": 320
+  },
+  "background": {
+    "aboutImagePresent": true,
+    "background": "radial-gradient(at 100% 0%, rgb(234, 242, 251), rgba(0, 0, 0, 0) 65%), linear-gradient(110deg, rgb(255, 255, 255) 5%, rgb(247, 250, 252) 48%, rgb(234, 242, 251) 100%)",
+    "heroImageCount": 0,
+    "panelLinkCount": 10,
+    "photoCaptionPresent": false
+  },
+  "console": [],
+  "limits": [
+    "IAB Chromium development preview; no physical-device/Safari/screen-reader run",
+    "No-JS fallback reviewed in source; browser JavaScript disabling not emulated"
+  ]
+}

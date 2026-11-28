@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="860" viewBox="0 0 760 860" fill="none">
+<!-- Original decorative artwork for Asiye Örs, 2026-10-28. No real office or financial data. -->
+<defs>
+<linearGradient id="blue" x1="524" y1="150" x2="197" y2="727" gradientUnits="userSpaceOnUse"><stop stop-color="#214D8A"/><stop offset="1" stop-color="#102C55"/></linearGradient>
+<radialGradient id="gold" cx="0" cy="0" r="1" gradientTransform="translate(549 161) rotate(63) scale(109)" gradientUnits="userSpaceOnUse"><stop stop-color="#F1D99C"/><stop offset=".65" stop-color="#C89B3C"/><stop offset="1" stop-color="#A97D2B"/></radialGradient>
+</defs>
+<path fill="#EAF2FB" d="M114 320c0-154 119-268 266-268s266 114 266 268v478H114V320Z"/>
+<path d="M89 781h584M89 759h584" stroke="#D7E2EF"/>
+<path d="M571 284c0-102-84-185-187-185s-187 83-187 185v454" stroke="#C89B3C" stroke-width="1.5"/>
+<path d="M525 306c0-76-63-138-141-138s-141 62-141 138v390" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="m163 330 370-74 76 424-370 74-76-424Z" fill="#D7E2EF"/>
+<path d="m183 293 370-38 43 430-370 38-43-430Z" fill="#EAF2FB" stroke="#FFFFFF" stroke-width="2"/>
+<path d="m201 303 357-23 28 400-357 23-28-400Z" fill="#FFFFFF"/>
+<path d="M257 351h269M257 374h190M257 417h269M257 459h269M257 501h269M257 543h269M257 585h269" stroke="#D7E2EF" stroke-width="2"/>
+<path d="M202 411c0-99 80-179 179-179s179 80 179 179v294H202V411Z" fill="url(#blue)"/>
+<path d="M259 417c0-68 55-123 123-123s123 55 123 123v288H259V417Z" stroke="#FFFFFF" stroke-opacity=".23"/>
+<path d="M287 420c0-53 43-96 96-96s96 43 96 96v285H287V420Z" stroke="#FFFFFF" stroke-opacity=".18"/>
+<path d="M381 379v326M202 604h358M202 633h358M202 662h358" stroke="#FFFFFF" stroke-opacity=".16"/>
+<circle cx="557" cy="176" r="62" fill="url(#gold)"/><circle cx="557" cy="176" r="75" stroke="#C89B3C" stroke-opacity=".35"/>
+<path d="M185 705h392v28H185z" fill="#163A70"/><path d="M168 733h428v15H168z" fill="#102C55"/>
+<path d="M339 487h87M382 444v86" stroke="#C89B3C" stroke-width="2"/><circle cx="382" cy="487" r="61" stroke="#C89B3C" stroke-width="1.5"/>
+<path d="m151 204 21-5m-11-10 1 24M608 477l27 6m-9-17-10 27" stroke="#C89B3C" stroke-width="1.5"/>
+</svg>

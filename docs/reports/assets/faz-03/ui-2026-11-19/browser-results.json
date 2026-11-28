@@ -1,0 +1,173 @@
+{
+  "date": "2026-11-19T05:51:03.850Z",
+  "browser": "IAB Chromium; development preview",
+  "homeMetrics": {
+    "bandColor": "rgb(22, 58, 112)",
+    "currencies": [
+      "USD\nDolar\n\nAlış\n50,3536 TL\nSatış\n50,4444 TL",
+      "EUR\nEuro\n\nAlış\n55,2451 TL\nSatış\n55,3446 TL",
+      "GBP\nSterlin\n\nAlış\n66,2054 TL\nSatış\n66,5506 TL"
+    ],
+    "largeTcmbTitleRemoved": true,
+    "months": 12,
+    "panelAnimation": {
+      "duration": "0.64s",
+      "name": "financial-overview-module__To7IrG__panel-enter",
+      "opacity": "1"
+    },
+    "panelColor": "rgb(22, 58, 112)",
+    "panelLinks": 10,
+    "scrollWidth": 1425,
+    "ticker": {
+      "animation": "currency-ticker-module__Gr7lCG__currencyFlow",
+      "duration": "36s",
+      "state": "running",
+      "transform": "matrix(1, 0, 0, 1, -848.668, 0)"
+    },
+    "width": 1440
+  },
+  "tickerPause": {
+    "animationState": "paused",
+    "label": "Kur akışını oynat",
+    "manualPaused": "true",
+    "pressed": "true",
+    "transform": "matrix(1, 0, 0, 1, -36.4559, 0)"
+  },
+  "tickerResume": {
+    "animationState": "running",
+    "manualPaused": "false"
+  },
+  "serviceHover": {
+    "buttonBackground": "rgb(255, 255, 255)",
+    "buttonText": "rgb(22, 58, 112)",
+    "cardBackground": "rgb(22, 58, 112)",
+    "heading": "rgb(255, 255, 255)",
+    "summary": "rgb(234, 242, 251)"
+  },
+  "serviceFocus": {
+    "background": "rgb(200, 155, 60)",
+    "color": "rgb(31, 45, 61)",
+    "focusVisible": true
+  },
+  "aboutFocus": {
+    "focusVisible": true,
+    "focused": true,
+    "height": 44,
+    "outline": "solid"
+  },
+  "servicePageFocus": {
+    "cardBackground": "rgb(75, 104, 147)",
+    "cards": 6,
+    "focusVisible": true,
+    "focused": true,
+    "height": 44,
+    "outline": "solid",
+    "width": 129.8000030517578
+  },
+  "initialContact": {
+    "background": "rgb(16, 44, 85)",
+    "contactFields": [
+      {
+        "height": 49.60000228881836,
+        "name": "name",
+        "width": 253.5749969482422
+      },
+      {
+        "height": 49.60000228881836,
+        "name": "phone",
+        "width": 253.5749969482422
+      },
+      {
+        "height": 49.60000228881836,
+        "name": "businessType",
+        "width": 253.5749969482422
+      },
+      {
+        "height": 49.60000228881836,
+        "name": "topic",
+        "width": 253.5749969482422
+      },
+      {
+        "height": 145.60000610351562,
+        "name": "message",
+        "width": 527.1500244140625
+      }
+    ],
+    "formBackground": "rgb(33, 77, 138)",
+    "formDisabled": false,
+    "scrollWidth": 1425,
+    "unknownReferenceContactCopied": false,
+    "width": 1440
+  },
+  "emptyValidation": {
+    "focusId": "contact-name",
+    "location": "http://127.0.0.1:3000/#iletisim",
+    "messageError": "Mesajınız 10–1000 karakter olmalıdır.",
+    "messageInvalid": "true",
+    "nameError": "Ad soyad 2–80 karakter olmalıdır.",
+    "nameInvalid": "true"
+  },
+  "phoneValidation": {
+    "focusId": "contact-phone",
+    "phoneError": "Telefon numarası 10–15 rakam içermelidir.",
+    "phoneInvalid": "true",
+    "query": ""
+  },
+  "contactFocus": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(22, 58, 112)",
+    "focus": true,
+    "focusVisible": true,
+    "height": 52.10000228881836,
+    "outline": "solid"
+  },
+  "responsive": [
+    {
+      "contactColumns": "280px",
+      "fieldColumns": "minmax(0px, 1fr)",
+      "fieldWidth": 238.40000915527344,
+      "overflow": false,
+      "scrollWidth": 320,
+      "width": 320
+    },
+    {
+      "contactColumns": "704.8px",
+      "fieldColumns": "repeat(2, minmax(0px, 1fr))",
+      "fieldWidth": 321.6000061035156,
+      "overflow": false,
+      "scrollWidth": 753,
+      "width": 768
+    },
+    {
+      "contactColumns": "446.112px 468.425px",
+      "fieldColumns": "minmax(0px, 1fr)",
+      "fieldWidth": 416.375,
+      "overflow": false,
+      "scrollWidth": 1009,
+      "width": 1024
+    },
+    {
+      "contactWidth": 360,
+      "fieldColumns": "minmax(0px, 1fr)",
+      "fieldWidth": 278.3999938964844,
+      "layout": "320px",
+      "phoneHref": "tel:+905309762090",
+      "scrollWidth": 360,
+      "whatsappHref": "https://wa.me/905309762090",
+      "width": 375
+    },
+    {
+      "fieldColumns": "minmax(0px, 1fr)",
+      "fieldWidth": 333.4125061035156,
+      "layout": "357.388px 375.263px",
+      "scrollWidth": 805,
+      "width": 820
+    }
+  ],
+  "consoleAfterFinalReload": [],
+  "limits": [
+    "Reduced motion and forced-colors reviewed in source, not emulated in browser",
+    "No real WhatsApp draft opened or message sent",
+    "Safari, physical devices and screen reader not tested"
+  ]
+}

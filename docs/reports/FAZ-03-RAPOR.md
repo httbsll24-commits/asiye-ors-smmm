@@ -1,0 +1,195 @@
+# FAZ 3 — GELİŞTİRME VE TEST RAPORU
+
+## Hero ve telefon menüsü revizyonu — 28 Kasım 2026
+
+**Durum: DEVAM EDİYOR — F3-13 DOĞRULAMASI BEKLENİYOR.** Kullanıcının yeni isteği mevcut Faz 3'e eklendi: hero fotoğrafı ve temsili görsel açıklaması kaldırılarak beyaz/açık mavi geçişli, ince geometrili CSS arka planı kullanılır; başlık, metin, düğmeler, yerleşim ve bilgi paneli korunur. Telefon görünümünde (`48rem` altı) hamburger menü kararı, 18 Kasım'daki görünür yatay mobil menü tercihinin yerini alır. Eski karar ve teslim kayıtları tarihsel olarak korunur; masaüstü menüsü ve yapışkan başlık devam eder.
+
+Dosyalar, doğrulama planı ve açık işler [28 Kasım hero ve mobil menü revizyon raporunda](FAZ-03-HERO-MOBIL-MENU-REVIZYON.md) kayıtlıdır. Bu revizyonun otomatik ve gerçek tarayıcı sonuçları henüz kaydedilmedi; aşağıdaki 18–19 Kasım sonuçları yeni değişikliklerin kanıtı değildir. F3-03 ve F3-06 açık, Faz 3 **DEVAM EDİYOR**; Faz 4/Faz 5 için genel geçiş onayı yoktur.
+
+## Takvim düzeltmesi — 19 Kasım uygulaması, 28 Kasım rapor kaydı
+
+Geçmiş kayıtların her görünümden kaldırılması, üç aylık gelecek görünümü, son 7 gün için kum saati rozeti ve referansa uygun takvim kartları tamamlandı. **19 Kasım'da** tip/lint, **53/53 test** ve son kaynakların production build'i geçti; ay/KDV filtresi, eski geçmiş kayıt URL'si, ana sayfa özeti ve responsive düzen tarayıcıda kontrol edildi. Ayrıntılar, dosyalar ve doğrulama sınırları [takvim revizyon raporunda](FAZ-03-TAKVIM-REVIZYON.md) kayıtlıdır. Bu sonuçlar 28 Kasım'da yeniden çalıştırılmış testler olarak sunulmaz. Faz 3 **DEVAM EDİYOR**; aşağıdaki önceki teslim kayıtları tarihsel kapsamlarını korur.
+
+## Güncel kapsam eki — 19 Kasım 2026
+
+**Durum: DEVAM EDİYOR — FAZ KAPANMADI.** Kullanıcının 19 Kasım ana sayfa görsel revizyonu ve formu etkinleştirme isteği mevcut Faz 3'e eklendi. Formun gönderim kanalı, kullanıcının “whatsapa yönlendirsin” yanıtıyla mevcut işletme telefonuna WhatsApp mesaj taslağı açılması olarak belirlendi. Bu dar onay genel Faz 4/Faz 5 başlangıcı değildir.
+
+- Altı hizmet başlığının tamamı **18 Kasım 2026 / K4** kullanıcı teyidiyle yayımlanmıştır. Aşağıdaki ilk ara kayıtta bulunan “0 onaylı hizmet / altı taslak” bilgisi o eski kaynak durumuna aittir; güncel hizmet sayısı **6**'dır. Ayrıntılı alt işlemler ve özel prosedürler bu başlık teyidinden türetilmez.
+- WhatsApp yönlendirmesi **19 Kasım 2026 / K5** kullanım onayıyla merkezî kayda işlendi. Telefon/adresin 28 Ekim teyitleri ve hizmetlerin K4 tarihi korunur. Hesabın bağımsız kontrolü veya gerçek mesaj teslimi doğrulanmış sayılmaz.
+- Form alanları doğrulanarak kodlanmış mesaj taslağı açılır; son gönderme işlemi kullanıcıda kalır. E-posta/SMTP/API gönderimi, otomatik son mesaj veya harita entegrasyonu bu dar kapsamda geliştirilmez.
+- Kur şeridinin görünümü, hareket/duraklatma durumları ve ana sayfa görsel düzeni aynı faz içinde revize edilir. TCMB kaynağı, bülten tarihi ve günlük/anlık olmayan veri açıklaması korunur.
+
+Ayrıntılı revizyon, değişen dosyalar ve **yeni kaynaklar üzerinde gerçekten tamamlanan doğrulamalar** [19 Kasım görsel revizyon raporunda](./FAZ-03-GORSEL-REVIZYON.md) kayıtlıdır. Son kaynaklarda tip/lint, **42 test**, production build ve **13 HTTP rota/metadata kontrolü** geçti. Geliştirme önizlemesinde responsive, hover/klavye ve form hata kontrolleri yapıldı. Gerçek WhatsApp mesajı gönderilmedi; azaltılmış hareket tercihi tarayıcıda emüle edilmedi. Mevcut Next.js güvenlik uyarısı açık bakım konusudur. Aşağıdaki 18 Kasım testleri kendi tarihsel kaynak kopyalarını doğrular; bu ek faz kapanışı değildir.
+
+## 18 Kasım 2026 — Tarihsel kurumsal/içerik ara raporu
+
+Aşağıdaki görev, kaynak ve test kayıtları ilk ara teslim anına aittir. Güncel onaylar ve kalan kapsam için yukarıdaki 19 Kasım eki ile proje planı esas alınır.
+
+Proje: **Asiye Örs SMMM**  
+Tarih: **18 Kasım 2026 — Europe/Istanbul**  
+Kapsam: **Kurumsal Sayfalar, Hizmet Kataloğu/Şablonu ve SSS**  
+Durum: **DEVAM EDİYOR — FAZ KAPANMADI**
+
+Kullanıcının “Faz 3’e geçmeni onaylıyorum” mesajıyla Faz 2 kabul edildi ve Faz 3 başlatıldı. Önce [proje planı](../../PROJECT_PLAN.md) ve [Faz 2 raporu](FAZ-02-RAPOR.md), 10 Kasım rota düzeltmesi dahil incelendi. Faz 2 raporu tarihsel haliyle korundu.
+
+**Tamamlanmayı bekleyenler:** Gerçek hizmetlerin ve kapsamlarının kullanıcı teyidi; yeni sayfaların gerçek tarayıcıda responsive/klavye incelemesi; eşzamanlı kaynak değişikliklerinin son birleşik doğrulaması. Bu rapor tamamlanmış faz veya Faz 4'e geçiş onayı değildir. Faz 3 kapanmadığı için sonraki faza geçiş sorusu henüz sorulmuyor.
+
+## 1. Tamamlanan görevler
+
+| Görev | Durum ve teslim |
+| --- | --- |
+| F3-01 | **Kodlandı.** `/hakkimizda`: merkezi ad/unvan, Seydişehir/Konya, teyitli telefon/adres, 28 Ekim 2026 tarihli 5 yıl deneyim beyanı; ek kariyer/eğitim/başarı iddiası yok |
+| F3-02 | **Altyapı tamamlandı.** `/hizmetler` listesi, `/hizmetler/[slug]` şablonu, tipli katalog ve katı yayın filtresi. Şu anda onaylı hizmet sayısı **0**, altı aday taslak |
+| F3-03 | **AÇIK.** Kapsam, hedef kitle, süreç, hazırlık, SSS ve ilişkili hizmet alanları/sunumu hazır; gerçek metinler hizmet teyidi gelmeden doldurulup yayımlanmadı |
+| F3-04 | **Kodlandı.** Ayrı SSS sayfası, breadcrumb ve ilişkili sayfa bağlantıları; altı mevcut soru ana sayfayla ortak katalogda |
+| F3-05 | **Otomatik kontroller geçti.** Tip/build, taslak/olmayan slug 404, yalnız yayımlanabilir statik parametreler ve benzersiz metadata; gerçek yayımlanmış hizmetin HTTP/görsel doğrulaması bekliyor |
+| F3-06 | **AÇIK.** Kaynak/yayın kontrolleri ve bu ara rapor hazır; hizmet içerik kabulü ve görsel/klavye tarayıcı doğrulaması bitmedi |
+
+Çalışma sırasında aynı klasörde yapışkan başlık, mobil kaydırılabilir menü, TCMB/GİB kodları ve `/vergi-takvimi` rotası eklendiği gözlendi. Bunlar bu kurumsal/içerik uygulaması oturumunda yazılmadı ve geri alınmadı. Planda görünen F3-07–09 kayıtları korunmuştur; bu rapor o işlerin doğrulandığı veya bu oturumda yetkilendirildiği iddiasında bulunmaz. Eşzamanlı çalışma/kapsam kullanıcıya soruldu.
+
+## 2. Oluşturulan ve değiştirilen dosyalar
+
+Bu kurumsal/hizmet/SSS çalışmasında oluşturulanlar:
+
+```text
+src/app/hakkimizda/page.tsx
+src/app/hizmetler/page.tsx
+src/app/hizmetler/[slug]/page.tsx
+src/app/sikca-sorulan-sorular/page.tsx
+src/app/not-found.tsx
+src/components/content/breadcrumbs.tsx
+src/components/content/interior-page.tsx
+src/components/content/interior.module.css
+src/components/content/faq-list.tsx
+src/components/content/service-content.tsx
+src/components/content/service-content.module.css
+src/content/services.ts
+src/content/faqs.ts
+src/lib/content/catalog.ts
+tests/content.test.ts
+scripts/check-content.mjs
+docs/reports/FAZ-03-RAPOR.md
+docs/reports/assets/faz-03/http-results.json
+docs/reports/assets/faz-03/source-manifest.json
+```
+
+Bu çalışma kapsamında değiştirilenler:
+
+| Dosya | Değişiklik |
+| --- | --- |
+| `src/config/navigation.ts` | Kurumsal/Hizmetler gerçek rotaları, Footer SSS rotası; iç sayfalarda ana sayfa fragment çözümlemesi |
+| `src/components/layout/site-header.tsx` | Opsiyonel `pagePath`; iç sayfalardan çalışan iletişim/navigasyon |
+| `src/components/layout/site-footer.tsx` | Opsiyonel `pagePath`; gerçek kurumsal/SSS ve doğru fragment hedefleri |
+| `src/components/layout/mobile-navigation.tsx` | Sunucu başlangıç konumu ve aktif sayfa/üst hizmet rotası eşleşmesi |
+| `src/components/sections/home/home-sections.tsx` | Hizmet/SSS katalogları tek kaynağa bağlandı; kurumsal ve SSS sayfa bağlantıları |
+| `scripts/check-home.mjs` | Yeni kurumsal/hizmet rota beklentileri ve ayrı Faz 3 çıktı klasörü; bu revizyonda çalıştırılmadı |
+| `PROJECT_PLAN.md` | 18 Kasım geçiş onayı, tamamlanan görevler ve açık işler |
+| `README.md` | Kurumsal sayfa adresleri ve HTTP kontrolü/rapor sınırları |
+
+Yeni paket kurulmadı. `package.json`, `package-lock.json`, merkezi işletme verisi, altı analiz belgesi, Faz 0–2 raporları ve iki R2 görselinin toplam **15** başlangıç hash'i karşılaştırıldığı anda değişmemişti. Başlangıçta ayrıca kaydedilen `globals.css` hash'i eşzamanlı değişiklik nedeniyle farklıydı; bu çalışma o dosyayı düzenlemedi. Aynı şekilde sonradan değişen layout/home stilleri ve veri dosyaları bu dosya listesinde kurumsal çalışmanın ürünü olarak gösterilmez.
+
+Mevcut yedekler, eski rapor/görüntüler ve geliştirme sunucusu korundu. Git/deploy/DNS işlemi yapılmadı.
+
+## 3. Yapılan geliştirmeler
+
+### Kurumsal ve ortak sayfa yapısı
+
+- Mavi/altın tasarım değişkenleriyle ortak iç sayfa başlığı, tek H1, `main#main-content`, breadcrumb, içerik alanı, telefon çağrısı ve mevcut Header/Footer.
+- Hakkımızda sayfasında bilinen olgularla kısa tanıtım; 5 yıl deneyim otomatik artırılmadan gerçek beyan tarihiyle gösterilir. Kuruluş/mezuniyet/ruhsat yılı, ekip, sertifika, ödül ve çevre ilçe iddiası üretilmedi.
+- Genel 404 arayüzü ana sayfa/hizmet/SSS bağlantıları verir; geçersiz slug ana sayfaya yönlendirilmez.
+- Yeni sayfalarda benzersiz title/description ve ilgili canonical; önizleme `noindex, nofollow` mirası korunur. Sitemap/schema veya yayın sistemi bu kapsamda kurulmadı.
+
+### Hizmet yayın güvenliği
+
+`ServiceRecord`; kimlik, slug, başlık/özet/giriş, hedef kitle, kapsam, süreç, hazırlık, ilgili SSS/hizmetler, SEO, durum, kaynaklı doğrulama ve yayın tarihini tipli olarak tutar.
+
+Bir hizmet ancak aşağıdakilerin **tamamı** sağlandığında listeye, ana sayfaya, statik parametrelere ve detay erişimine girer:
+
+1. Kayıt `published` olmalı, tarih geçerli ve gelecek tarihli olmamalı.
+2. Hizmetin kendi doğrulaması açık `userConfirmed` / `officiallyVerified` olmalı; yalnız `reported` yeterli değildir.
+3. Merkezi işletme hizmet listesi de teyitli olmalı ve aynı hizmet kimliğini içermeli.
+4. Kapsam, hedef kitle, süreç, giriş/özet ve SEO alanları eksiksiz olmalı.
+5. Kimlik/slug/ilişki doğrulamaları geçmeli; kopuk veya yayımlanmamış hedefler kontrol edilir.
+
+Altı aday `draft/pending` ve `publishedAt:null` tutuldu. Kapsam/hedef kitle/süreç dizileri teyit beklediğinden boş bırakıldı. “Yayımlandı” alanını tek başına değiştirmek hizmeti açmaz. `dynamicParams = false` ve yayın filtresi aynı katalogdan türetilir; altı adayın URL'si şu anda 404'tür. Testteki sentetik olumlu kayıt yalnız birim testinin belleğindedir; uygulama kataloğuna veya rotalara eklenmedi.
+
+### SSS ve bağlantılar
+
+Altı mevcut soru/yanıt tek `faqCatalog` içinde; telefon/adres/deneyim merkezi profilden türetilir. Dayanak tarihler korunur; katalog incelemesi bağımsız resmî teyit gibi sunulmaz. Aynı `FaqAnswer` telefon metnini doğru `tel:` bağlantısına dönüştürür. Native `details/summary` bileşeni kullanılır.
+
+İç sayfalardaki ana sayfa bölüm hedefleri `/#...` biçimine çevrilir. Kurumsal/Hizmetler ve Footer SSS bağlantıları gerçek sayfalara gider; her sayfanın başa dönüşü kendi `#main-content` hedefine yönelir.
+
+## 4. Yapılan testler ve sınırları
+
+**Önemli kaynak sınırı:** Aşağıdaki başarılı sonuçlar, eşzamanlı menü/TCMB/GİB eklemelerinden önce hazırlanan kurumsal/hizmet/SSS kaynaklarına aittir. Güncel çalışma dizininin tamamı için “son kontroller geçti” sonucu çıkarılamaz.
+
+| Kontrol | Gerçek sonuç |
+| --- | --- |
+| `npm.cmd run typecheck -- --incremental false` | **GEÇTİ**, kurumsal kaynaklarda TypeScript hatası yok |
+| `npm.cmd run lint` | **GEÇTİ**, çalıştırıldığı kurumsal kaynak durumunda 0 hata/uyarı |
+| `npm.cmd test` | **GEÇTİ**, **25/25**: önceki 13 veri/tasarım testi + 12 yeni katalog testi |
+| Yeni içerik testleri | **GEÇTİ**, taslak/pending/reported, tek taraflı teyit, eksik içerik, gelecek/geçersiz tarih, çakışma, kopuk ilişki ve İstanbul tarihi; olumlu test fikstürü |
+| İzole `npm.cmd run build` | **GEÇTİ**, Turbopack, TypeScript ve statik üretim; `/`, sistem 404, Hakkımızda, Hizmetler, SSS ve yayımlanabilir parametre şablonu |
+| Kaynak kopyası | Başlangıçta **48 dosya** asıllarıyla hash üzerinden eşleşti; kaynak kopyası/manifest aşağıda |
+| Production `node scripts/check-content.mjs` | **GEÇTİ**, **22 kontrol / 14 HTTP isteği**; ayrı `127.0.0.1:3001` sunucusu |
+| Rotalar | `/`, `/hakkimizda`, `/hizmetler`, `/sikca-sorulan-sorular` → **200** |
+| Negatif rotalar | Altı taslak hizmet, olmayan hizmet, `/admin`, `/calc`, `/admin/calc` → **404** |
+| HTML/metadata | Tek H1/main/Header/Footer, `lang=tr`, benzersiz başlık/açıklama, yeni üç sayfada doğru canonical ve noindex; tekrar ID yok |
+| Bağlantılar | Sekiz navigasyon hedefi, Footer ve sayfalar arası fragment hedefleri, merkezi telefon; kırık yerel bağlantı/uydurma iletişim kanalı yok |
+| SSS | Ana sayfa ve ayrı SSS sayfasında ortak katalogdaki altı soru/yanıt HTML'de mevcut |
+| Kontrast/token | Mevcut 19 renk tokenı/21 oran testi geçti; yeni içerik CSS'inde tanımsız token başvurusu bulunmadı |
+| Açık dev sunucusu | `http://127.0.0.1:3000/hakkimizda` → 200 ve doğru sayfa başlığı; bu süreç durdurulmadı |
+
+Build, aktif geliştirme sunucusunun `.next` dizinine dokunmamak için `.cache/faz-03-build-20261118-1795009163287` içinde alındı. Kopyadaki ikinci lock dosyası Next.js çalışma kökü uyarısı üretti; build başarıyla tamamlandı, asıl config/lock değiştirilmedi.
+
+**Kalıcı kanıtlar:**
+
+- [Production HTTP/HTML sonuçları](assets/faz-03/http-results.json)
+- [Test edilen kaynak dosyalarının SHA-256 manifesti](assets/faz-03/source-manifest.json)
+
+**Tamamlanmayan doğrulamalar:**
+
+- In-app browser erişimi “browser access host is unavailable” döndürdü. Açık Chrome penceresiyle devam etme girişimi “Computer Use app approval timed out” sonucuyla bitti.
+- Yeni responsive ekran görüntüsü, gerçek klavye/odak/SSS etkileşimi ve konsol/hydration incelemesi bu oturumda tamamlanmadı. `check-home.mjs` güncellendi ama çalıştırılmadı. Sonradan değişen menü/veri kapsamıyla beklentileri ayrıca uyarlanmalıdır.
+- Yayımlanmış gerçek hizmet olmadığı için pozitif detay sayfası HTTP/görsel incelemesi yapılamadı; boş/taslak/olmayan rota kontrolleri yapıldı.
+- Gerçek cihaz, Safari/Firefox, ekran okuyucu, Lighthouse/saha performansı, güncel paket audit'i, gerçek arama/gönderim/yayın testi yapılmadı.
+- Önceki Faz 2 ekran görüntüleri/testleri yeni Faz 3 sayfalarının kanıtı olarak kullanılmadı.
+- Aynı klasöre daha sonra eklenen TCMB/GİB/menü kodları için bu raporda başarı iddiası yok.
+
+## 5. Sorunlar ve çözümleri
+
+| Sorun / eksik | Uygulanan yaklaşım |
+| --- | --- |
+| Faz geçiş onayı var; hizmet/kapsam teyidi yok | Kullanıcıya ayrı kapsam sorusu soruldu. Hizmet kaydı/onay tarihi uydurulmadı; taslaklar görünmez ve 404 |
+| Ayrıntılı biyografi veya portre yok | Yalnız mevcut kaynaklı kimlik/konum/iletişim ve tarihli deneyim beyanı kullanıldı |
+| Aynı sorular ana sayfada ve iç sayfada tekrar edecekti | Altı SSS tek veri kaynağına, ortak telefon sunumuna taşındı |
+| İç sayfalarda `#iletisim` gibi hedefler boşa düşebilirdi | Sayfa bağlamına göre ana sayfa köküne bağlanan fragment çözümlemesi |
+| Aktif geliştirme sunucusu açık | İzole kaynak kopyasında build ve ayrı 3001 portu; yalnız bu oturumun production sunucusu sonunda durduruldu |
+| Görsel tarayıcı erişimi yok / onay zaman aşımı | Başarı olarak işaretlenmedi; HTTP/HTML sonuçları ayrı kapsamla kaydedildi |
+| Kaynaklar testten sonra başka çalışma tarafından değiştirildi | Değişiklikler korunup kullanıcıya kapsam soruldu; test edilen kopya manifestle belgelendi; güncel birleşik build iddiası yapılmadı |
+
+## 6. Eksik kalan işler
+
+1. **Gerçekte sunulan hizmetler ve her birinin kısa kapsamı:** Genel Muhasebe, Defter Tutma, Beyanname İşlemleri, Vergi Süreçleri, Şirket İşlemleri ve E-Dönüşüm başlıklarından hangilerinin sunulduğu bilinmiyor.
+2. Teyit edilen hizmetlerin hedef kitle/kapsam/süreç metinlerini hazırlayıp kayıtları kaynak ve gerçek onay tarihiyle yayıma almak; tüm hizmet ilişkilerini ve detay rotalarını tekrar kontrol etmek.
+3. Yeni sayfaların 320/375/768/1024/1440 px görsel görünümü, klavye gezinmesi ve ekran okuyucu incelemesi.
+4. Eşzamanlı ek çalışmalarla kurumsal sayfaların son birleşik kaynak durumunu doğrulamak; değişen menü/veri davranışlarına uygun testleri netleştirmek.
+5. Kullanıcı içerik/tasarım düzeltmeleri varsa aynı Faz 3 içinde tamamlayıp raporu güncellemek.
+
+Telefon/adres tekrar teyit beklemiyor. Bilinmeyen e-posta/saat/WhatsApp/harita/logo/gerçek fotoğraf ve çevre ilçeler bu kurumsal çalışmada doldurulmadı.
+
+## 7. Sonraki adımlar ve faz sınırı
+
+Önce yukarıdaki **Faz 3** açık işleri tamamlanacaktır. Sonra plan/rapor son testlerle güncellenir, faz **ONAY BEKLİYOR** yapılır ve açık Faz 4 geçiş onayı istenir. Şu anda Faz 3'ün tamamlandığı veya Faz 4'e geçilebileceği söylenmez.
+
+Kullanıcı açıkça Faz 4'e geçiş onayı verdiğinde dosya tabanlı bilgi/duyuru içerikleri ve ilgili kalan veri işleri ele alınabilir. Bu liste yalnız plan bilgisidir; yeni faz uygulama yetkisi değildir.
+
+## Yerel inceleme
+
+Mevcut açık geliştirme sunucusunda:
+
+- [Hakkımızda](http://127.0.0.1:3000/hakkimizda)
+- [Hizmetler](http://127.0.0.1:3000/hizmetler)
+- [Sıkça Sorulan Sorular](http://127.0.0.1:3000/sikca-sorulan-sorular)
+
+Sunucu kapalıysa proje kökünde `npm.cmd run dev` → **http://127.0.0.1:3000**. Bu çalışma için açılan izole production sunucusu durdurulmuştur. Canlı domain/yayın işlemi yapılmadı.

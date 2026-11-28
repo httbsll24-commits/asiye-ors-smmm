@@ -1,0 +1,308 @@
+.form {
+  --focus-color: var(--focus-on-dark);
+  --focus-separator: var(--brand-hover);
+
+  min-inline-size: 0;
+  color: var(--background-surface);
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem 1.25rem;
+  min-inline-size: 0;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.legend {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.field {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  min-inline-size: 0;
+}
+
+.field label {
+  color: var(--background-surface);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.field label > span {
+  color: var(--background-blue);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.control {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 3rem;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-small);
+  padding: 0.75rem 0.875rem;
+  background: var(--background-surface);
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.5;
+  caret-color: var(--brand-primary);
+  transition: border-color var(--motion-fast) var(--ease-standard);
+}
+
+.control::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+.control:focus {
+  border-color: var(--brand-primary);
+}
+
+.control[aria-invalid="true"] {
+  border-color: var(--status-error);
+  box-shadow: inset 0 0 0 1px var(--status-error);
+}
+
+.control:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--focus-separator);
+}
+
+.control:disabled {
+  background: var(--background-disabled);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.selectWrap {
+  position: relative;
+  min-inline-size: 0;
+}
+
+.select {
+  appearance: none;
+  padding-inline-end: 2.75rem;
+  cursor: pointer;
+}
+
+.selectIcon {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.875rem;
+  color: var(--text-secondary);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.message {
+  min-block-size: 9rem;
+  resize: vertical;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.hint,
+.notice {
+  color: var(--background-blue);
+  font-size: 0.75rem;
+  line-height: 1.65;
+}
+
+.notice {
+  max-inline-size: 66ch;
+  font-size: 0.8125rem;
+}
+
+.error,
+.errorSummary {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+  border: 1px solid var(--status-error);
+  border-radius: 0.3rem;
+  padding: 0.4rem 0.55rem;
+  background: var(--background-surface);
+  color: var(--status-error);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.error > svg,
+.errorSummary > svg {
+  flex: none;
+  margin-block-start: 0.15rem;
+}
+
+.errorSummary {
+  --focus-color: var(--focus-ring);
+  --focus-separator: var(--background-surface);
+
+  margin-block-end: 1rem;
+  padding: 0.75rem;
+}
+
+.errorSummary a {
+  color: inherit;
+  font-weight: 500;
+  text-underline-offset: 0.2em;
+}
+
+.submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-inline-size: 0;
+  min-block-size: 3.25rem;
+  border: 1px solid var(--accent-primary);
+  border-radius: var(--radius-small);
+  padding: 0.875rem 1rem;
+  background: var(--accent-primary);
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) var(--ease-standard),
+    border-color var(--motion-fast) var(--ease-standard),
+    color var(--motion-fast) var(--ease-standard),
+    transform var(--motion-fast) var(--ease-standard);
+}
+
+.submit > svg {
+  flex: none;
+}
+
+.submit:hover:not(:disabled),
+.submit:focus-visible {
+  border-color: var(--background-surface);
+  background: var(--background-surface);
+  color: var(--brand-primary);
+  transform: translateY(-2px);
+}
+
+.submit:active:not(:disabled) {
+  border-color: var(--text-primary);
+  background: var(--accent-primary);
+  color: var(--text-primary);
+  transform: translateY(0);
+}
+
+.submit:disabled {
+  border-color: var(--border-control);
+  background: var(--background-disabled);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.result {
+  min-inline-size: 0;
+}
+
+.status {
+  color: var(--background-surface);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.status:not(:empty) {
+  margin-block-start: 1rem;
+}
+
+.fallback {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-block-size: 2.75rem;
+  margin-block-start: 0.35rem;
+  color: var(--background-surface);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-underline-offset: 0.25em;
+  overflow-wrap: anywhere;
+}
+
+.fallback > svg {
+  flex: none;
+}
+
+.fallback:hover {
+  color: var(--background-surface);
+  text-decoration-thickness: 2px;
+}
+
+.noScript {
+  margin-block-start: 1rem;
+  color: var(--background-surface);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.noScript a {
+  color: inherit;
+  font-weight: 500;
+}
+
+@container (min-width: 28rem) {
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .control,
+  .submit {
+    transition: none;
+  }
+
+  .submit:is(:hover, :focus-visible, :active) {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .control,
+  .submit {
+    border-color: ButtonText;
+  }
+
+  .control:focus-visible,
+  .submit:focus-visible,
+  .fallback:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+
+  .control:disabled,
+  .submit:disabled {
+    border-color: GrayText;
+    color: GrayText;
+  }
+
+  .error,
+  .errorSummary {
+    border-color: CanvasText;
+  }
+}

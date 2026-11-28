@@ -1,0 +1,445 @@
+.main {
+  background: var(--background-surface);
+}
+
+.titleBand {
+  border-block-end: 1px solid var(--border-subtle);
+  background: var(--background-blue);
+}
+
+.breadcrumbs {
+  padding-block: 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-inline-size: 0;
+}
+
+.breadcrumbs li > svg {
+  flex: none;
+}
+
+.breadcrumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  color: var(--brand-primary);
+  text-underline-offset: 0.25em;
+}
+
+.breadcrumbs [aria-current="page"] {
+  color: var(--text-primary);
+}
+
+.titleContent {
+  max-inline-size: 48rem;
+  padding-block: 1.25rem 2.5rem;
+}
+
+.eyebrow,
+.sectionLabel {
+  color: var(--accent-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  line-height: 1.6;
+}
+
+.titleContent h1 {
+  margin-block-start: 0.75rem;
+  font-size: clamp(2rem, 1.65rem + 1.6vw, 3rem);
+  line-height: 1.2;
+}
+
+.description {
+  max-inline-size: 64ch;
+  margin-block-start: 1rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.body {
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+}
+
+.profileGrid {
+  display: grid;
+  align-items: start;
+  gap: 2rem;
+}
+
+.prose {
+  min-inline-size: 0;
+  max-inline-size: 65ch;
+}
+
+.prose h2 {
+  margin-block-start: 0.625rem;
+  font-size: clamp(1.5rem, 1.3rem + 0.6vw, 2rem);
+  line-height: 1.35;
+}
+
+.prose p:not(.sectionLabel) {
+  margin-block-start: 1.125rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.inlineLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: 2.75rem;
+  margin-block-start: 1rem;
+  color: var(--brand-primary);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.inlineLink > svg {
+  flex: none;
+}
+
+.profileCard {
+  min-inline-size: 0;
+  border: 1px solid var(--border-subtle);
+  border-block-start: 3px solid var(--accent-primary);
+  border-radius: var(--radius-small);
+  padding: 1.5rem;
+  background: var(--background-page);
+}
+
+.profileName {
+  margin-block-end: 1.25rem;
+  color: var(--brand-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.facts {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+}
+
+.facts > div {
+  min-inline-size: 0;
+}
+
+.facts dt {
+  margin-block-end: 0.25rem;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.facts dd > span {
+  display: block;
+  margin-block-start: 0.25rem;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.section {
+  margin-block-start: 3rem;
+  padding-block-start: 2.5rem;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.sectionHeading {
+  max-inline-size: 40rem;
+}
+
+.sectionHeading h2 {
+  font-size: clamp(1.5rem, 1.3rem + 0.6vw, 2rem);
+  line-height: 1.35;
+}
+
+.sectionHeading > p {
+  margin-block-start: 0.75rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.approachGrid {
+  display: grid;
+  gap: 1rem;
+  margin-block-start: 1.5rem;
+}
+
+.approachCard {
+  min-inline-size: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-small);
+  padding: 1.25rem;
+  background: var(--background-surface);
+}
+
+.approachCard > svg {
+  margin-block-end: 1rem;
+  color: var(--brand-primary);
+}
+
+.approachCard h3 {
+  margin-block-end: 0.625rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+.approachCard p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+
+.officePanel {
+  display: grid;
+  align-items: start;
+  gap: 1.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-small);
+  padding: 1.5rem;
+  background: var(--background-blue);
+}
+
+.officePanel h2 {
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+
+.officePanel address {
+  max-inline-size: 45ch;
+  margin-block-start: 0.75rem;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+  font-style: normal;
+  line-height: 1.8;
+}
+
+.officeActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.officeActions .inlineLink {
+  margin: 0;
+}
+
+.faqPageGrid {
+  display: grid;
+  align-items: start;
+  gap: 2rem;
+}
+
+.faqIntro h2 {
+  max-inline-size: 20ch;
+  font-size: clamp(1.5rem, 1.3rem + 0.6vw, 2rem);
+  line-height: 1.35;
+}
+
+.faqIntro p {
+  max-inline-size: 36ch;
+  margin-block-start: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.85;
+}
+
+.faqIntroLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-block-start: 0.75rem;
+}
+
+.faqIntroLinks .inlineLink {
+  margin: 0;
+}
+
+.faqList {
+  min-inline-size: 0;
+  border-block-start: 1px solid var(--border-subtle);
+}
+
+.faqItem {
+  min-inline-size: 0;
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.faqItem summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 3.5rem;
+  padding-block: 1rem;
+  color: var(--brand-primary);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.65;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqItem summary > svg {
+  flex: none;
+  transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+.faqItem[open] summary > svg {
+  transform: rotate(45deg);
+}
+
+.faqAnswer {
+  padding: 0 2rem 1.25rem 0;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.85;
+}
+
+.callout {
+  border-block-start: 3px solid var(--accent-primary);
+  padding-block: clamp(2rem, 3.5vw, 3rem);
+  background: var(--brand-primary);
+  color: var(--background-surface);
+}
+
+.calloutInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+}
+
+.calloutCopy {
+  max-inline-size: 41rem;
+}
+
+.calloutEyebrow {
+  margin-block-end: 0.75rem;
+  color: var(--background-blue);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.075em;
+}
+
+.calloutCopy h2 {
+  color: var(--background-surface);
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  line-height: 1.35;
+}
+
+.calloutCopy > p:last-child {
+  margin-block-start: 0.75rem;
+  color: var(--background-blue);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+
+.calloutActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  min-inline-size: 0;
+}
+
+.calloutDetails {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  color: var(--background-surface);
+  font-size: 0.8125rem;
+  text-underline-offset: 0.25em;
+}
+
+.calloutDetails:hover {
+  color: var(--background-surface);
+  text-decoration-thickness: 2px;
+}
+
+@media (min-width: 48rem) {
+  .titleContent {
+    padding-block: 1.5rem 3rem;
+  }
+
+  .profileGrid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    gap: 3rem;
+  }
+
+  .approachGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .officePanel {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .officeActions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .faqPageGrid {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.4fr);
+    gap: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faqItem summary > svg {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .titleBand,
+  .profileCard,
+  .section,
+  .approachCard,
+  .officePanel,
+  .faqList,
+  .faqItem,
+  .callout {
+    border-color: CanvasText;
+  }
+}

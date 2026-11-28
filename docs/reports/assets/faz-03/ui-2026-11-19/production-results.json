@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-19T05:49:28.500Z",
+  "passed": 13,
+  "uniqueServiceTitles": 6,
+  "uniqueServiceDescriptions": 6,
+  "results": [
+    {
+      "path": "/",
+      "expected": 200,
+      "status": 200,
+      "title": "Seydişehir Mali Müşavir | Asiye Örs SMMM",
+      "description": "Seydişehir / Konya’da Asiye Örs, Serbest Muhasebeci Mali Müşavir. Mali müşavirlik hizmetinin kapsamını görüşmek için iletişime geçin."
+    },
+    {
+      "path": "/hakkimizda",
+      "expected": 200,
+      "status": 200,
+      "title": "Hakkımızda | Asiye Örs SMMM",
+      "description": "Asiye Örs, Seydişehir / Konya’da Serbest Muhasebeci Mali Müşavir. Mesleki kimlik, büro ve iletişim bilgileri."
+    },
+    {
+      "path": "/hizmetler",
+      "expected": 200,
+      "status": 200,
+      "title": "Hizmetler | Asiye Örs SMMM",
+      "description": "Seydişehir / Konya’da Asiye Örs ile mali müşavirlik hizmetinin kapsamını ve işletmenizin ihtiyaçlarını görüşün."
+    },
+    {
+      "path": "/sikca-sorulan-sorular",
+      "expected": 200,
+      "status": 200,
+      "title": "Sıkça Sorulan Sorular | Asiye Örs SMMM",
+      "description": "Asiye Örs SMMM ile iletişim, Seydişehir’deki büro konumu ve ilk görüşme hakkında sıkça sorulan soruların yanıtları."
+    },
+    {
+      "path": "/vergi-takvimi",
+      "expected": 200,
+      "status": 200,
+      "title": "Vergi Takvimi | Asiye Örs SMMM",
+      "description": "Gelir İdaresi Başkanlığı kaynaklı vergi takvimini ay ve konuya göre inceleyin."
+    },
+    {
+      "path": "/hizmetler/genel-muhasebe",
+      "expected": 200,
+      "status": 200,
+      "title": "Genel Muhasebe | Asiye Örs SMMM",
+      "description": "Muhasebe ihtiyaçlarınızı ve hizmet kapsamını görüşün."
+    },
+    {
+      "path": "/hizmetler/defter-tutma",
+      "expected": 200,
+      "status": 200,
+      "title": "Defter Tutma | Asiye Örs SMMM",
+      "description": "İşletmenizin kayıt düzenine ilişkin kapsamı konuşun."
+    },
+    {
+      "path": "/hizmetler/beyanname-islemleri",
+      "expected": 200,
+      "status": 200,
+      "title": "Beyanname İşlemleri | Asiye Örs SMMM",
+      "description": "İhtiyacınız olan desteğin ayrıntılarını sorun."
+    },
+    {
+      "path": "/hizmetler/vergi-surecleri",
+      "expected": 200,
+      "status": 200,
+      "title": "Vergi Süreçleri | Asiye Örs SMMM",
+      "description": "Vergiye ilişkin sorularınız ve destek kapsamı için görüşün."
+    },
+    {
+      "path": "/hizmetler/sirket-islemleri",
+      "expected": 200,
+      "status": 200,
+      "title": "Şirket İşlemleri | Asiye Örs SMMM",
+      "description": "İşletmenizin planları ve destek ihtiyacını paylaşın."
+    },
+    {
+      "path": "/hizmetler/e-donusum",
+      "expected": 200,
+      "status": 200,
+      "title": "E-Dönüşüm | Asiye Örs SMMM",
+      "description": "E-belge ihtiyaçlarınız için kapsamı değerlendirin."
+    },
+    {
+      "path": "/hizmetler/olmayan-hizmet",
+      "expected": 404,
+      "status": 404,
+      "title": "Sayfa bulunamadı | Asiye Örs SMMM",
+      "description": "Asiye Örs SMMM — Serbest Muhasebeci Mali Müşavir, Seydişehir / Konya."
+    },
+    {
+      "path": "/olmayan-sayfa",
+      "expected": 404,
+      "status": 404,
+      "title": "Sayfa bulunamadı | Asiye Örs SMMM",
+      "description": "Asiye Örs SMMM — Serbest Muhasebeci Mali Müşavir, Seydişehir / Konya."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "phase": 3,
+  "generatedAt": "2026-11-18T13:46:06.409Z",
+  "timeZone": "Europe/Istanbul",
+  "catalogDate": "2026-11-18",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Yerel origin ve sınırlı HTTP yolları",
+      "status": "passed",
+      "details": {
+        "origin": "http://127.0.0.1:3001",
+        "allowedPathCount": 14
+      }
+    },
+    {
+      "name": "Statik hizmet parametreleri yalnız yayımlanabilir katalogdan gelir",
+      "status": "passed",
+      "details": {
+        "published": 0,
+        "unpublished": 6
+      }
+    },
+    {
+      "name": "/: HTTP, semantik HTML, metadata, gezinme ve bilgi durumu",
+      "status": "passed",
+      "details": {
+        "title": "Seydişehir Mali Müşavir | Asiye Örs SMMM",
+        "description": "Seydişehir / Konya’da Asiye Örs, Serbest Muhasebeci Mali Müşavir. Mali müşavirlik hizmetinin kapsamını görüşmek için iletişime geçin.",
+        "canonical": null,
+        "ids": 32
+      }
+    },
+    {
+      "name": "/hakkimizda: HTTP, semantik HTML, metadata, gezinme ve bilgi durumu",
+      "status": "passed",
+      "details": {
+        "title": "Hakkımızda | Asiye Örs SMMM",
+        "description": "Asiye Örs, Seydişehir / Konya’da Serbest Muhasebeci Mali Müşavir. Mesleki kimlik, büro ve iletişim bilgileri.",
+        "canonical": "https://asiyeorssmm.com.tr/hakkimizda",
+        "ids": 11
+      }
+    },
+    {
+      "name": "/hizmetler: HTTP, semantik HTML, metadata, gezinme ve bilgi durumu",
+      "status": "passed",
+      "details": {
+        "title": "Hizmetler | Asiye Örs SMMM",
+        "description": "Seydişehir / Konya’da Asiye Örs ile mali müşavirlik hizmetinin kapsamını ve işletmenizin ihtiyaçlarını görüşün.",
+        "canonical": "https://asiyeorssmm.com.tr/hizmetler",
+        "ids": 9
+      }
+    },
+    {
+      "name": "/sikca-sorulan-sorular: HTTP, semantik HTML, metadata, gezinme ve bilgi durumu",
+      "status": "passed",
+      "details": {
+        "title": "Sıkça Sorulan Sorular | Asiye Örs SMMM",
+        "description": "Asiye Örs SMMM ile iletişim, Seydişehir’deki büro konumu ve ilk görüşme hakkında sıkça sorulan soruların yanıtları.",
+        "canonical": "https://asiyeorssmm.com.tr/sikca-sorulan-sorular",
+        "ids": 15
+      }
+    },
+    {
+      "name": "Sayfa title, description ve canonical değerleri benzersiz",
+      "status": "passed",
+      "details": {
+        "pages": 4
+      }
+    },
+    {
+      "name": "/: yerel bağlantılar ve fragment hedefleri",
+      "status": "passed",
+      "details": {
+        "internalLinks": 40,
+        "fragments": 25
+      }
+    },
+    {
+      "name": "/hakkimizda: yerel bağlantılar ve fragment hedefleri",
+      "status": "passed",
+      "details": {
+        "internalLinks": 36,
+        "fragments": 20
+      }
+    },
+    {
+      "name": "/hizmetler: yerel bağlantılar ve fragment hedefleri",
+      "status": "passed",
+      "details": {
+        "internalLinks": 36,
+        "fragments": 20
+      }
+    },
+    {
+      "name": "/sikca-sorulan-sorular: yerel bağlantılar ve fragment hedefleri",
+      "status": "passed",
+      "details": {
+        "internalLinks": 36,
+        "fragments": 20
+      }
+    },
+    {
+      "name": "Ana sayfa ve SSS sayfası ortak katalog içeriğini gösterir",
+      "status": "passed",
+      "details": {
+        "homepageDetails": 6,
+        "faqPageDetails": 6
+      }
+    },
+    {
+      "name": "/hizmetler/genel-muhasebe: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/defter-tutma: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/beyanname-islemleri: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/vergi-surecleri: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/sirket-islemleri: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/e-donusum: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/hizmetler/faz-03-bulunamayan-hizmet: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/admin: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/calc: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    },
+    {
+      "name": "/admin/calc: yayımlanmayan veya olmayan rota 404",
+      "status": "passed"
+    }
+  ],
+  "requests": [
+    {
+      "pathname": "/",
+      "status": 200
+    },
+    {
+      "pathname": "/sikca-sorulan-sorular",
+      "status": 200
+    },
+    {
+      "pathname": "/hizmetler",
+      "status": 200
+    },
+    {
+      "pathname": "/hakkimizda",
+      "status": 200
+    },
+    {
+      "pathname": "/hizmetler/genel-muhasebe",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/defter-tutma",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/beyanname-islemleri",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/vergi-surecleri",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/sirket-islemleri",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/e-donusum",
+      "status": 404
+    },
+    {
+      "pathname": "/hizmetler/faz-03-bulunamayan-hizmet",
+      "status": 404
+    },
+    {
+      "pathname": "/admin",
+      "status": 404
+    },
+    {
+      "pathname": "/calc",
+      "status": 404
+    },
+    {
+      "pathname": "/admin/calc",
+      "status": 404
+    }
+  ],
+  "publishedServiceSlugs": [],
+  "unpublishedServiceSlugs": [
+    "genel-muhasebe",
+    "defter-tutma",
+    "beyanname-islemleri",
+    "vergi-surecleri",
+    "sirket-islemleri",
+    "e-donusum"
+  ],
+  "faqCount": 6,
+  "limitations": [
+    "Salt okunur HTTP ve HTML kontrolüdür; JavaScript, görsel düzen, odak ve ekran okuyucu davranışını test etmez.",
+    "Dış siteler ve iletişim kanalları açılmaz; yalnız yapılandırılmış hedefleri kontrol edilir."
+  ],
+  "baseUrl": "http://127.0.0.1:3001",
+  "finishedAt": "2026-11-18T13:46:06.643Z",
+  "checkCount": 22,
+  "requestCount": 14
+}

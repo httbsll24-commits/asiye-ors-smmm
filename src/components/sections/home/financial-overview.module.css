@@ -1,0 +1,243 @@
+.panel {
+  opacity: 1;
+  transform: none;
+}
+
+.infoGrid > .infoCard,
+.highlightGrid > .highlightCard,
+.rows > .row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  min-inline-size: 0;
+  border: 1px solid var(--border-control);
+  padding: 0;
+  transition:
+    background-color var(--motion-normal) var(--ease-standard),
+    border-color var(--motion-normal) var(--ease-standard),
+    box-shadow var(--motion-normal) var(--ease-standard);
+}
+
+.infoGrid > .infoCard:hover,
+.infoGrid > .infoCard:focus-within,
+.rows > .row:hover,
+.rows > .row:focus-within {
+  border-color: var(--accent-primary);
+  background: var(--brand-primary);
+  box-shadow: 0 3px 10px rgb(0 0 0 / 16%);
+}
+
+.infoLink,
+.highlightLink,
+.rowLink {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 2.75rem;
+  border-radius: inherit;
+  text-decoration: none;
+}
+
+.infoLink {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: 3rem;
+  padding: 0.5rem;
+  color: var(--background-surface);
+}
+
+.infoLink > p {
+  min-inline-size: 0;
+}
+
+.actionLabel {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem;
+  margin-block-start: 0.2rem;
+  color: inherit;
+  font-size: 0.5625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.actionLabel > svg {
+  flex: none;
+  color: inherit;
+}
+
+.highlightLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-block-size: 4.2rem;
+  padding: 0.55rem 0.35rem;
+  color: var(--brand-primary);
+  text-align: center;
+}
+
+.highlightGrid > .highlightCard {
+  border-color: var(--background-surface);
+}
+
+.highlightGrid > .highlightCard:hover,
+.highlightGrid > .highlightCard:focus-within {
+  border-color: var(--accent-primary);
+  background: var(--background-blue);
+  box-shadow: 0 3px 10px rgb(0 0 0 / 16%);
+}
+
+.goldCard .highlightLink {
+  color: var(--text-primary);
+}
+
+.highlightGrid > .goldCard {
+  border-color: var(--accent-primary);
+}
+
+.highlightGrid > .goldCard:hover,
+.highlightGrid > .goldCard:focus-within {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
+.rowLink {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem;
+  color: var(--background-surface);
+}
+
+.rowLink > svg {
+  flex: none;
+}
+
+.infoLink:hover .actionLabel,
+.infoLink:focus-visible .actionLabel,
+.highlightLink:hover .actionLabel,
+.highlightLink:focus-visible .actionLabel,
+.rowLink:hover > span,
+.rowLink:focus-visible > span {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+@media (min-width: 40rem) {
+  .highlightLink {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .rowLink {
+    grid-template-columns: 1rem minmax(0, 1fr) auto minmax(0, 0.8fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .panel {
+    animation: panel-enter 640ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  }
+
+  .reveal {
+    animation: content-enter 420ms cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  }
+
+  .revealTop {
+    animation-delay: 60ms;
+  }
+
+  .revealInfo {
+    animation-delay: 100ms;
+  }
+
+  .revealHighlights {
+    animation-delay: 140ms;
+  }
+
+  .revealTimeline {
+    animation-delay: 180ms;
+  }
+
+  .revealRows {
+    animation-delay: 220ms;
+  }
+
+  .revealNote {
+    animation-delay: 260ms;
+  }
+
+  .panel:focus-within,
+  .panel:focus-within .reveal {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes content-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.35rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel,
+  .reveal {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .infoGrid > .infoCard,
+  .highlightGrid > .highlightCard,
+  .rows > .row {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .infoGrid > .infoCard,
+  .highlightGrid > .highlightCard,
+  .rows > .row {
+    border-color: LinkText;
+    box-shadow: none;
+  }
+
+  .infoGrid > .infoCard:focus-within,
+  .highlightGrid > .highlightCard:focus-within,
+  .rows > .row:focus-within {
+    border-color: Highlight;
+  }
+
+  .infoLink:focus-visible,
+  .highlightLink:focus-visible,
+  .rowLink:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+}

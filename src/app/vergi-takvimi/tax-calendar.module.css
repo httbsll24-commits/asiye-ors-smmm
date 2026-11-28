@@ -1,0 +1,28 @@
+.layout { display: grid; align-items: start; gap: 1.5rem; min-inline-size: 0; }
+.filters { min-inline-size: 0; border: 1px solid var(--border-subtle); border-top: 3px solid var(--accent-primary); border-radius: var(--radius-medium); padding: 1.25rem; background: var(--background-blue); }
+.filters h2 { color: var(--brand-primary); font-size: 1.25rem; }
+.filters form { display: grid; gap: 1rem; margin-block-start: 1.25rem; }
+.filterField { display: grid; align-content: start; gap: .5rem; min-inline-size: 0; }
+.filters label { color: var(--text-primary); font-size: .875rem; font-weight: 600; }
+.filters input { inline-size: 100%; min-inline-size: 0; min-block-size: 3rem; border: 1px solid var(--border-control); border-radius: var(--radius-small); padding: .75rem; background: var(--background-surface); color: var(--text-primary); font-size: 1rem; }
+.filterHint { grid-column: 1 / -1; color: var(--text-secondary); font-size: .875rem; line-height: 1.65; }
+.filterActions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.filterActions button { font-size: .875rem; }
+.reset, .intro a, .empty a { display: inline-flex; align-items: center; gap: .4rem; min-block-size: 2.75rem; color: var(--brand-primary); font-size: .875rem; font-weight: 600; text-underline-offset: .2em; }
+.results { min-inline-size: 0; }
+.intro { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; }
+.intro h2 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
+.eyebrow { margin-block-end: .4rem; color: var(--accent-text); font-size: .875rem; font-weight: 600; letter-spacing: .05em; }
+.notice { margin-block-start: 1rem; border-inline-start: 3px solid var(--accent-primary); border-radius: 0 var(--radius-small) var(--radius-small) 0; padding: 1rem 1.25rem; background: var(--background-blue); color: var(--text-primary); font-size: .875rem; line-height: 1.7; }
+.notice p + p { margin-block-start: .5rem; }
+.scope { font-weight: 600; }
+.count { margin-block: 1.5rem .75rem; color: var(--text-secondary); font-size: .875rem; }
+.eventList { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.eventList > li { min-inline-size: 0; }
+.empty { margin-block-start: 1.5rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-medium); padding: clamp(1.25rem, 3vw, 2rem); background: var(--background-blue); color: var(--text-secondary); line-height: 1.7; }
+.empty svg { color: var(--brand-primary); }
+.empty h3 { margin-block-start: .75rem; color: var(--brand-primary); font-size: 1.25rem; }
+.empty p { margin-block-start: .5rem; font-size: 1rem; }
+@media (min-width: 40rem) { .filters form { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 75rem) { .layout { grid-template-columns: 15rem minmax(0, 1fr); } .filters { position: sticky; inset-block-start: 10rem; } .filters form { grid-template-columns: minmax(0, 1fr); } }
+@media (forced-colors: active) { .filters, .notice, .empty { border-color: CanvasText; } .filters input { border-color: ButtonText; } }

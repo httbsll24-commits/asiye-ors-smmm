@@ -1,0 +1,201 @@
+{
+  "phase": 3,
+  "scope": "Kurumsal/hizmet/SSS — eşzamanlı TCMB/GİB/menü eklemelerinden önceki test edilen kaynak kopyası",
+  "target": "C:\\projeler\\asiyeors-web\\.cache\\faz-03-build-20261118-1795009163287",
+  "copiedFiles": 48,
+  "matchingHashes": true,
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "2df133cff4d4dc12e2d47c6b74971ceb1f38b6439922bac06bbac7bcf5c48cfd"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "30e34c1070a570e4f7713ff651f9b28744b0f89812f1505387e6c39b08df8d87"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "1e39b42a0598c7fe5918af02e6fc0e9efffcc6f7ef7de94351192d7d2c3f476a"
+    },
+    {
+      "path": "next-env.d.ts",
+      "sha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b"
+    },
+    {
+      "path": "next.config.ts",
+      "sha256": "5fa04a810adc1aaac0575af373dd8b43b61690efb2e13f6a116c270782c6f791"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "6d322cbeb8feec2c5612f5186bd80940d27342d8f1a37ae87728f4321b0fbf0f"
+    },
+    {
+      "path": "src/app/globals.css",
+      "sha256": "d1e89f1db03ffa9039fc401b578a178b4b41ee293a99bb7b9a2bca30177f0d25"
+    },
+    {
+      "path": "src/app/hakkimizda/page.tsx",
+      "sha256": "c7610b470f6755f48a7cde487b09f39570106a9c97ae687e54913db52b77018a"
+    },
+    {
+      "path": "src/app/hizmetler/page.tsx",
+      "sha256": "ed40f0eb5a5e2e53b3e1b171abd21d5952983f8c86a15899ff816d2265961864"
+    },
+    {
+      "path": "src/app/hizmetler/[slug]/page.tsx",
+      "sha256": "ba4caa1fab34f0ba1ca774509baa93db52963d2075cb3a904a871f1dc9a5fa10"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "sha256": "9855389b9025af5f08bb79a13b48c22897daf80b833dc62c103e0cd73b5daefc"
+    },
+    {
+      "path": "src/app/not-found.tsx",
+      "sha256": "f54fa41da9b8007370a280ab8ade75ed0a44b4550df75b8dfa4e3b48b6c62cfb"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "sha256": "fb0a65e4246aeca397c49fc357d0111f53dd68ff35cd52433c934a0a60e71e05"
+    },
+    {
+      "path": "src/app/preview.module.css",
+      "sha256": "8079b4aa2d3a10a1865663d330a5322c7abec99a395416ba4c23e95a60ddca49"
+    },
+    {
+      "path": "src/app/sikca-sorulan-sorular/page.tsx",
+      "sha256": "1418d669b52577cd781f37e3440e5ab4e67d99cc7f53ce63aeed277e581060c7"
+    },
+    {
+      "path": "src/components/content/breadcrumbs.tsx",
+      "sha256": "2bbcc9f8348d17c6f4257da6482c1d0725d951e2a99a8f1725c2ac5e7fd7fa60"
+    },
+    {
+      "path": "src/components/content/faq-list.tsx",
+      "sha256": "71fd4c5b0987095bbd9a1a355a8c8154094a7ca31db9a26413b252b2a4fd21df"
+    },
+    {
+      "path": "src/components/content/interior-page.tsx",
+      "sha256": "76ef7275bea9de51545e1b09425bd67061c15d36ea2d736e8fa3d93ac92cb919"
+    },
+    {
+      "path": "src/components/content/interior.module.css",
+      "sha256": "374445beafe921ae05463016dcbbb57459c7571484b41f35f59382493c431751"
+    },
+    {
+      "path": "src/components/content/service-content.module.css",
+      "sha256": "15b3383319417f571f30ecbb5a9535d93c0a3791a7be82e0922939709686fbae"
+    },
+    {
+      "path": "src/components/content/service-content.tsx",
+      "sha256": "c9cb17aa8a35ec217f5fa2ff990d3aebfb0ba9475cc0633aaa825e5311fc18a6"
+    },
+    {
+      "path": "src/components/dev/component-preview.tsx",
+      "sha256": "a85c68a204640ceb07bc8a512d2945e633ca7105de1689760518c6dfd003043b"
+    },
+    {
+      "path": "src/components/layout/layout.module.css",
+      "sha256": "720058c31618eb6d7b02dd335181dba87885814b9fef53d022647afb486f9a5d"
+    },
+    {
+      "path": "src/components/layout/mobile-navigation.tsx",
+      "sha256": "b8887fd728aca5c24365c40cdf7aeea929b807b963b0bbe6fc147db3d5193afd"
+    },
+    {
+      "path": "src/components/layout/site-footer.tsx",
+      "sha256": "5b49b6d1587958984679562b984b6cec3fe471570b518c259b2a76f1cc3e6476"
+    },
+    {
+      "path": "src/components/layout/site-header.tsx",
+      "sha256": "f60fc365503660b14107f66c7d1b26e889857819a8d17cc78f58c293db47cf01"
+    },
+    {
+      "path": "src/components/sections/home/financial-overview.tsx",
+      "sha256": "0928068edf9a166ec6dc9951e58b59bc1ddaad66a3584ef55dfb6060a6df94f9"
+    },
+    {
+      "path": "src/components/sections/home/home-sections.tsx",
+      "sha256": "ce55a332a066c9b04f199247532544461b3a6453bdd9092fcd3f941ffdc2a731"
+    },
+    {
+      "path": "src/components/sections/home/home.module.css",
+      "sha256": "8142f7da26e6f8b04f17a241e12fc7cd19ef84f8beb31c2587ced4bc761e2c92"
+    },
+    {
+      "path": "src/components/sections/home/information-areas.tsx",
+      "sha256": "15f77e1e406a9ce05efc8897252993bf5ef363f2f6bf4e074ec92174932abf82"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "sha256": "d208c7b3631b753e87dde7562951a2f30109daae240f891acd5a0beaaa6025ed"
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "sha256": "ab62634ecde7976a995e5d470ffd158ae9907cc06afd904f395d6c62162c8607"
+    },
+    {
+      "path": "src/components/ui/container.tsx",
+      "sha256": "7bc37ccb40ba7a9fe4c5862530af92724db3484e7ab0269dd6a2a46d6432c8f1"
+    },
+    {
+      "path": "src/components/ui/form-field.tsx",
+      "sha256": "b03e9eead7359255de7023e07b1259df66bb201ecec1c773e7364cd676d540b8"
+    },
+    {
+      "path": "src/components/ui/index.ts",
+      "sha256": "9d52a6b88bba5af8eb3ad68f48852e3c6ddda25f6e9ee8be05801e67c8ac8d06"
+    },
+    {
+      "path": "src/components/ui/section-heading.tsx",
+      "sha256": "077619cddce8739c37f25307b079df13222cc1c225ae04cb0225bbd9899616cd"
+    },
+    {
+      "path": "src/config/business.ts",
+      "sha256": "fb5c23f454034924219504b3029012a7d7dbdbdf11de25284534c051a925502f"
+    },
+    {
+      "path": "src/config/navigation.ts",
+      "sha256": "d2f77d694f3d6ef61556cd7b78d1b481eb4229bde082d2a195151494d2ea0d74"
+    },
+    {
+      "path": "src/content/faqs.ts",
+      "sha256": "19d66fc4e0f0592a654d2962be11d26574c64bf464c5e450bc6b5c1f0ebceaea"
+    },
+    {
+      "path": "src/content/services.ts",
+      "sha256": "0c70683de7784ffc6c62fa2b9eb040c36f5eba172989bcd629bcd6869ed03984"
+    },
+    {
+      "path": "src/lib/content/catalog.ts",
+      "sha256": "c04bd3ad407146a18d7f88e5c49417593399365eccdbe8e5aac6498707edd02a"
+    },
+    {
+      "path": "src/lib/content/validation.ts",
+      "sha256": "3b0cce9383cd2c4a3977ca0693daa28c84d7374d42e44ee1c0dc2b7694105638"
+    },
+    {
+      "path": "public/fonts/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "public/fonts/OFL.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    {
+      "path": "public/images/accounting-composition.svg",
+      "sha256": "9828478eaa02a16023ff0aae870c6d49e719f95e80128767150ad04b0a2dc8a3"
+    },
+    {
+      "path": "public/images/office-documents-r2.png",
+      "sha256": "0ea678b7583e077a49268c5364b363593abebd5ce4ad1164f528d8649d1bf544"
+    },
+    {
+      "path": "public/images/regional-landscape-r2.png",
+      "sha256": "e50994d557be83b9b8d0bbe6a20f94e98724551b3a83c7bdc8fc82b7b9296730"
+    }
+  ]
+}

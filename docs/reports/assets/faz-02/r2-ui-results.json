@@ -1,0 +1,408 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:3001",
+  "browser": "Chrome/156.0.8078.73",
+  "viewports": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "mobileToggleVisible": true,
+      "desktopNavigationVisible": false,
+      "buttonTargets": true,
+      "smallTargets": [],
+      "footerMinimum": 44,
+      "footerLinkTargets": true,
+      "smallFooterTargets": [],
+      "excludedHiddenTargets": [
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-close",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "0530 976 20 90",
+          "width": 90.953125,
+          "height": 15
+        }
+      ],
+      "excludedInlineTextTargets": [],
+      "overflowElements": []
+    },
+    {
+      "width": 375,
+      "scrollWidth": 360,
+      "mobileToggleVisible": true,
+      "desktopNavigationVisible": false,
+      "buttonTargets": true,
+      "smallTargets": [],
+      "footerMinimum": 44,
+      "footerLinkTargets": true,
+      "smallFooterTargets": [],
+      "excludedHiddenTargets": [
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-close",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "0530 976 20 90",
+          "width": 90.953125,
+          "height": 15
+        }
+      ],
+      "excludedInlineTextTargets": [],
+      "overflowElements": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "mobileToggleVisible": true,
+      "desktopNavigationVisible": false,
+      "buttonTargets": true,
+      "smallTargets": [],
+      "footerMinimum": 44,
+      "footerLinkTargets": true,
+      "smallFooterTargets": [],
+      "excludedHiddenTargets": [
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-close",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "0530 976 20 90",
+          "width": 90.953125,
+          "height": 15
+        }
+      ],
+      "excludedInlineTextTargets": [],
+      "overflowElements": []
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "mobileToggleVisible": true,
+      "desktopNavigationVisible": false,
+      "buttonTargets": true,
+      "smallTargets": [],
+      "footerMinimum": 24,
+      "footerLinkTargets": true,
+      "smallFooterTargets": [],
+      "excludedHiddenTargets": [
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-close",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "0530 976 20 90",
+          "width": 90.953125,
+          "height": 15
+        }
+      ],
+      "excludedInlineTextTargets": [],
+      "overflowElements": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "mobileToggleVisible": false,
+      "desktopNavigationVisible": true,
+      "buttonTargets": true,
+      "smallTargets": [],
+      "footerMinimum": 24,
+      "footerLinkTargets": true,
+      "smallFooterTargets": [],
+      "excludedHiddenTargets": [
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-toggle",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-navigation-close",
+          "text": "",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "text": "0530 976 20 90",
+          "width": 90.953125,
+          "height": 15
+        }
+      ],
+      "excludedInlineTextTargets": [],
+      "overflowElements": []
+    }
+  ],
+  "semantics": {
+    "lang": "tr",
+    "headerCount": 1,
+    "mainCount": 1,
+    "footerCount": 1,
+    "h1Count": 1,
+    "duplicateIds": [],
+    "skipLinkCount": 1,
+    "headerBrand": {
+      "text": "Asiye Örs SMMMSerbest Muhasebeci Mali Müşavir",
+      "label": "Asiye Örs SMMM ana sayfa"
+    },
+    "headerText": "Seydişehir / KonyaSerbest Muhasebeci Mali Müşavir0530 976 20 90Asiye Örs SMMMSerbest Muhasebeci Mali MüşavirAna SayfaKurumsalHizmetlerNeden BizBilgi MerkeziDuyurularVergi TakvimiİletişimSayfada gezinMenü01Ana Sayfa02Kurumsal03Hizmetler04Neden Biz05Bilgi Merkezi06Duyurular07Vergi Takvimi08İletişimİhtiyaç duyduğunuz bölüme doğrudan geçin.İletişime geçin",
+    "headerContactCta": {
+      "href": "#iletisim",
+      "label": "İletişime geçin"
+    },
+    "desktopNavigation": [
+      {
+        "href": "/",
+        "text": "Ana Sayfa",
+        "current": "page"
+      },
+      {
+        "href": "#hakkimizda",
+        "text": "Kurumsal",
+        "current": null
+      },
+      {
+        "href": "#hizmetler",
+        "text": "Hizmetler",
+        "current": null
+      },
+      {
+        "href": "#neden-biz",
+        "text": "Neden Biz",
+        "current": null
+      },
+      {
+        "href": "#bilgi-merkezi",
+        "text": "Bilgi Merkezi",
+        "current": null
+      },
+      {
+        "href": "#duyurular",
+        "text": "Duyurular",
+        "current": null
+      },
+      {
+        "href": "#vergi-takvimi",
+        "text": "Vergi Takvimi",
+        "current": null
+      },
+      {
+        "href": "#iletisim",
+        "text": "İletişim",
+        "current": null
+      }
+    ],
+    "mobileNavigation": [
+      {
+        "href": "/",
+        "text": "01Ana Sayfa",
+        "current": "page"
+      },
+      {
+        "href": "#hakkimizda",
+        "text": "02Kurumsal",
+        "current": null
+      },
+      {
+        "href": "#hizmetler",
+        "text": "03Hizmetler",
+        "current": null
+      },
+      {
+        "href": "#neden-biz",
+        "text": "04Neden Biz",
+        "current": null
+      },
+      {
+        "href": "#bilgi-merkezi",
+        "text": "05Bilgi Merkezi",
+        "current": null
+      },
+      {
+        "href": "#duyurular",
+        "text": "06Duyurular",
+        "current": null
+      },
+      {
+        "href": "#vergi-takvimi",
+        "text": "07Vergi Takvimi",
+        "current": null
+      },
+      {
+        "href": "#iletisim",
+        "text": "08İletişim",
+        "current": null
+      }
+    ],
+    "prematurePageLinks": [],
+    "heroCtas": [
+      "tel:+905309762090",
+      "#hizmetler"
+    ],
+    "whyUsSection": true,
+    "financialOverview": {
+      "illustrative": "true",
+      "months": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "hasIllustrativeLabel": true,
+      "progressControls": 0,
+      "unsupportedCounts": [],
+      "currencyAmounts": []
+    },
+    "unavailableData": [
+      {
+        "id": "exchange-rates",
+        "status": "unavailable",
+        "hasExplanation": true
+      },
+      {
+        "id": "bilgi-merkezi",
+        "status": "unavailable",
+        "hasExplanation": true
+      },
+      {
+        "id": "duyurular",
+        "status": "unavailable",
+        "hasExplanation": true
+      },
+      {
+        "id": "vergi-takvimi",
+        "status": "unavailable",
+        "hasExplanation": true
+      },
+      {
+        "id": "contact-map",
+        "status": "unavailable",
+        "hasExplanation": true
+      }
+    ],
+    "unavailableExchangeAmounts": [],
+    "pendingServiceCardCount": 0,
+    "noEmbeddedMap": true,
+    "mainFocusable": true,
+    "brokenFragments": [],
+    "invalidHrefs": [],
+    "phoneLinks": [
+      "tel:+905309762090",
+      "tel:+905309762090",
+      "tel:+905309762090",
+      "tel:+905309762090",
+      "tel:+905309762090",
+      "tel:+905309762090"
+    ],
+    "footerPhone": "0530 976 20 90",
+    "footerText": "Asiye Örs SMMMSerbest Muhasebeci Mali MüşavirSeydişehir / KonyaHızlı erişimAna SayfaKurumsalNeden BizBilgi MerkeziDuyurularVergi TakvimiHizmet yaklaşımıHizmet yaklaşımıİlk görüşme süreciMesleki kimlikSıkça sorulan sorularDoğrudan iletişimİletişim0530 976 20 90Hacıseyitali Mahallesi, 153066. Sokak No:8/6, Seydişehir/Konya© 2026 Asiye Örs SMMM. Tüm hakları saklıdır.Sayfanın başına dön ↑",
+    "unverifiedChannelLinks": [],
+    "localRoutes": [
+      "/"
+    ],
+    "imageAlt": true,
+    "decorativeHeroImages": true,
+    "remoteImages": [],
+    "unverifiedServiceClaims": [],
+    "noContactForm": true,
+    "previewNoindex": true
+  },
+  "localRoutes": [
+    {
+      "route": "/",
+      "status": 200
+    }
+  ],
+  "fonts": [
+    {
+      "familyName": "Inter Variable",
+      "postScriptName": "InterVariable-Display-SemiBold",
+      "isCustomFont": true,
+      "glyphCount": 45
+    }
+  ],
+  "keyboard": {
+    "skipLink": true,
+    "mainFocus": true,
+    "modalFocusTrap": true,
+    "escapeRestoresFocus": true,
+    "closeButtonRestoresFocus": true,
+    "anchorClosesAndFocusesTarget": true,
+    "desktopHidesToggle": true,
+    "resizeClosesMenu": true,
+    "faqCount": 6,
+    "shortViewportFocus": {
+      "width": 375,
+      "height": 500,
+      "beforeWrap": {
+        "id": "",
+        "href": "#iletisim",
+        "top": 371.1875,
+        "bottom": 431.1875,
+        "dialogScrollTop": 158,
+        "scrollable": true,
+        "intersectsVisibleArea": true
+      },
+      "forwardWrap": {
+        "id": "mobile-navigation-close",
+        "href": null,
+        "top": 32.59375,
+        "bottom": 76.59375,
+        "dialogScrollTop": 0,
+        "scrollable": true,
+        "intersectsVisibleArea": true
+      },
+      "backwardWrap": {
+        "id": "",
+        "href": "#iletisim",
+        "top": 371.1875,
+        "bottom": 431.1875,
+        "dialogScrollTop": 158,
+        "scrollable": true,
+        "intersectsVisibleArea": true
+      }
+    }
+  },
+  "externalRequests": [],
+  "exceptions": [],
+  "consoleErrors": [],
+  "screenshots": [
+    "docs/reports/assets/faz-02/mobile-320.png",
+    "docs/reports/assets/faz-02/desktop-1440.png",
+    "docs/reports/assets/faz-02/mobile-menu-375.png"
+  ],
+  "limitations": [
+    "Viewport emülasyonu gerçek Android/iOS cihazı değildir; Safari ve ekran okuyucu sesli çıktısı test edilmedi."
+  ]
+}
