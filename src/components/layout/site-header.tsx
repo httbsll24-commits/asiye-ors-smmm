@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { business } from "@/config/business";
-import { getNavigationItems, resolveNavigationHref } from "@/config/navigation";
+import { getNavigationItems } from "@/config/navigation";
 import { Container } from "@/components/ui/container";
 import { MobileNavigation } from "./mobile-navigation";
 import styles from "./layout.module.css";
@@ -42,7 +42,7 @@ export function SiteHeader({ pagePath = "/" }: SiteHeaderProps = {}) {
 
           <a
             className={styles.headerCta}
-            href={resolveNavigationHref("#iletisim", pagePath)}
+            href="/iletisim"
             aria-label="İletişime geçin"
           >
             <span className={styles.ctaLabel}>İletişime geçin</span>

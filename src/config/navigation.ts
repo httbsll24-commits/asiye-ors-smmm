@@ -52,15 +52,15 @@ export const navigationItems = [
     id: "whyUs",
     label: "Neden Biz",
     enabled: true,
-    currentHref: "#neden-biz",
-    futureHref: "/#neden-biz",
+    currentHref: "/neden-biz",
+    futureHref: "/neden-biz",
     phase: 2,
   },
   {
     id: "knowledge",
     label: "Bilgi Merkezi",
     enabled: true,
-    currentHref: "#bilgi-merkezi",
+    currentHref: "/bilgi-merkezi",
     futureHref: "/bilgi-merkezi",
     phase: 4,
   },
@@ -68,7 +68,7 @@ export const navigationItems = [
     id: "announcements",
     label: "Duyurular",
     enabled: true,
-    currentHref: "#duyurular",
+    currentHref: "/duyurular",
     futureHref: "/duyurular",
     phase: 4,
   },
@@ -84,7 +84,7 @@ export const navigationItems = [
     id: "contact",
     label: "İletişim",
     enabled: true,
-    currentHref: "#iletisim",
+    currentHref: "/iletisim",
     futureHref: "/iletisim",
     phase: 5,
   },
@@ -113,14 +113,14 @@ export function getNavigationItems(pagePath = "/"): readonly NavigationLink[] {
 
 export const footerNavigationItems: readonly NavigationLink[] = [
   ...enabledNavigationItems.filter(
-    (item) => item.href !== "/hizmetler" && item.href !== "#iletisim",
+    (item) => item.href !== "/hizmetler" && item.href !== "/iletisim",
   ),
 ];
 
 export const footerApproachItems: readonly NavigationLink[] = [
   { href: "/hizmetler", label: "Hizmet yaklaşımı" },
-  { href: "#surec", label: "İlk görüşme süreci" },
+  { href: "/neden-biz#surec", label: "İlk görüşme süreci" },
   { href: "/hakkimizda", label: "Mesleki kimlik" },
   { href: "/sikca-sorulan-sorular", label: "Sıkça sorulan sorular" },
-  { href: "#iletisim", label: "Doğrudan iletişim" },
+  { href: "/iletisim", label: "Doğrudan iletişim" },
 ];

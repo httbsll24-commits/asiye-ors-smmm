@@ -15,6 +15,8 @@ export type InteriorPageProps = Readonly<{
   description: string;
   breadcrumbs: readonly BreadcrumbItem[];
   children: ReactNode;
+  contained?: boolean;
+  showContactCallout?: boolean;
 }>;
 
 export function ContactCallout() {
@@ -45,7 +47,7 @@ export function ContactCallout() {
             {business.phone.display}
             <ArrowUpRight size={18} strokeWidth={1.7} aria-hidden="true" />
           </a>
-          <Link href="/#iletisim" className={styles.calloutDetails}>
+          <Link href="/iletisim" className={styles.calloutDetails}>
             İletişim bilgilerini görüntüleyin
           </Link>
         </div>
@@ -61,6 +63,8 @@ export function InteriorPage({
   description,
   breadcrumbs,
   children,
+  contained = true,
+  showContactCallout = true,
 }: InteriorPageProps) {
   return (
     <>
@@ -76,8 +80,8 @@ export function InteriorPage({
             </div>
           </Container>
         </div>
-        <Container className={styles.body}>{children}</Container>
-        <ContactCallout />
+        {contained ? <Container className={styles.body}>{children}</Container> : children}
+        {showContactCallout && <ContactCallout />}
       </main>
       <SiteFooter pagePath={pathname} />
     </>

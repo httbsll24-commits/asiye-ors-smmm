@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { business } from "@/config/business";
 import { assertBusinessProfile } from "@/lib/content/validation";
+import { getDeploymentMetadata } from "@/lib/deployment";
 import "./globals.css";
 
 const inter = localFont({
@@ -15,10 +16,13 @@ const inter = localFont({
 assertBusinessProfile(business);
 
 export const metadata: Metadata = {
-  metadataBase: new URL(business.siteUrl),
+  ...getDeploymentMetadata({
+    VERCEL_ENV: process.env.VERCEL_ENV,
+    NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+    VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL,
+  }, business.siteUrl),
   title: business.name,
   description: `${business.name} — ${business.legalTitle}, ${business.address.locality} / ${business.address.region}.`,
-  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({

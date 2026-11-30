@@ -2,6 +2,29 @@
 
 Tarih: 28 Ekim 2026. Kapsam: Faz 0 mimari önerisi; uygulama ve barındırma kurulumu yapılmadı. Geçiş kuralları: [PROJECT_PLAN](../PROJECT_PLAN.md).
 
+## Güncel mimari eki — 30 Kasım 2026
+
+Bu ek, kullanıcının ana sayfayı sadeleştirme ve GİB/SGK duyurularını otomatik güncel tutma talimatını kaydeder. Aşağıdaki Faz 0 kararları tarihsel bağlamlarını korur; ana sayfa akışı ve duyuru kaynağı için bu tarihli ek esas alınır. Çalışma mevcut Faz 3'ün dar kapsamıdır; genel Faz 4/Faz 5 başlangıcı değildir. Uygulama tamamlandı; ilk birleşik kontroller geçti, son tekrar/periyot kontrolleri [revizyon raporunda](reports/FAZ-03-ANASAYFA-DUYURU-REVIZYON.md) izlenir.
+
+Ana sayfa işletme/hizmetler hakkında kısa bir genel bakış sunar: hero, mevcut kur şeridi, sınırlı hizmet/kurumsal özeti, az sayıda son duyuru ve iletişim çağrısı. Ayrıntılı takvim, uzun SSS, çalışma süreci ve tam iletişim formu ana sayfada yinelenmez.
+
+| Rota | Güncel sorumluluk |
+| --- | --- |
+| `/hakkimizda` | Mesleki kimlik ve kurumsal ayrıntılar |
+| `/hizmetler` ve `/hizmetler/[slug]` | Teyitli hizmetlerin listesi ve kapsamları |
+| `/neden-biz` | Mevcut çalışma yaklaşımı ve ilk görüşme süreci |
+| `/bilgi-merkezi` | Gerçek SSS, vergi takvimi, duyurular ve resmî kaynaklara ulaşım; uydurma makale arşivi yok |
+| `/duyurular` | GİB ve SGK kaynaklarından alınan tarihli başlıklar ve doğrudan resmî detay bağlantıları |
+| `/vergi-takvimi` | Yaklaşan ve ileri tarihli yükümlülükler; mevcut tarih/filtre davranışı korunur |
+| `/sikca-sorulan-sorular` | Ortak katalogdaki yayımlanmış sorular |
+| `/iletisim` | Mevcut doğrulanmış kanallar ve WhatsApp mesaj taslağı formu |
+
+Menü ve sayfa içi eylemler uygun gerçek rotayı açar; kaldırılmış ana sayfa bölümlerine yönlenmez. Telefon hamburger menüsü, masaüstü navigasyonu ve mevcut mavi/altın tasarım sistemi korunur. Teyitsiz e-posta, çalışma saati, coğrafi koordinat veya hizmet iddiası eklenmez.
+
+Duyuru akışı sunucu adaptörü → normalize edilmiş `/api/duyurular` sonucu → liste/özet bileşeni şeklindedir. Başlık, kaynak kimliği, geçerli yayın tarihi ve doğrulanmış resmî detay URL'si taşınır; dış kaynağın HTML'i çalıştırılmaz. GİB ve SGK birbirinden bağımsız başarısız olabilir; birindeki hata diğerinin gerçek verisini gizlemez. Sunucu kaynak başına beş dakika önbellek, başarısız denemeden sonra 60 saniyelik tekrar aralığı ve eşzamanlı istek birleştirmesi uygular. API yanıtı `no-store` kullanır. Görünür açık sayfa beş dakikalık aralıkla, ilk açılışta ve görünürlük/odak dönüşünde kontrol eder; otomatik kontroller en az 60 saniye aralıklıdır. Kullanıcı ayrıca “Yenile” düğmesiyle kontrol başlatabilir. Bu, dış kaynakta yayımlanan her bilginin anında veya kesintisiz görüleceği garantisi değildir.
+
+Kaynaklara yeni veri için erişim başarısızsa kontrol zamanı, kaynak hatası ve varsa son başarılı veri açıkça ayrılır. Sunucu instance'ı ve açık tarayıcı son başarılı kopyayı en çok 24 saat korur; süresi dolan veri gösterilmez. Sunucu belleğinin süreç/instance ömrünü aşan kalıcılığı veya instance'lar arasında ortak olması varsayılmaz. Soğuk başlangıçta geçmiş kopya yoksa kaynağa erişilemediği gösterilir. Kaynak ve yayın zamanı uydurulmaz.
+
 ## Temel kararlar
 
 - Next.js App Router, React, TypeScript, Tailwind CSS ve ihtiyaç kadar Lucide React; kesin sürümler Faz 1'de seçilecek.

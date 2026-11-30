@@ -4,6 +4,23 @@ Tarih: 28.10.2026 · Faz: 0 · Durum: Mimari öneri
 
 Bu belgede belirtilen yollar, alanlar ve doğrulamalar gelecekteki uygulamanın planıdır. Bu fazda uygulama dosyası, veri paketi veya içerik işleme kodu oluşturulmamıştır. Her sonraki faz için [proje planındaki](../PROJECT_PLAN.md) kullanıcı onayı gerekir.
 
+## Güncel duyuru ve sayfa modeli eki — 30 Kasım 2026
+
+Yukarıdaki giriş ve aşağıdaki Faz 0 tabloları tarihsel öneridir. Kullanıcının 30 Kasım talimatıyla, mevcut Faz 3'ün dar revizyonunda GİB ve SGK resmî duyurularının otomatik alınması uygulandı. Bu alan için geçmişte önerilen yalnız `content/announcements/*.md` kaynağının yerine sunucu adaptörü kullanılır. Yeni bir genel faz geçişi veya blog/içerik yönetim sistemi yetkisi çıkarılmaz. Ana sayfa yalnız kısa özetler taşır; ayrıntılar kendi rotalarındadır. Genel mali makale veya duyuru içeriği uydurulmaz.
+
+`src/lib/data/announcements-shared.ts` normalleştirme sözleşmesini tanımlar:
+
+- `Announcement`: `id`, `source` (`gib` veya `sgk`), düz metin `title`, doğrulanmış resmî HTTPS `url`, geçerli `publishedAt`.
+- `AnnouncementSourceStatus`: `id`, `label`, resmî liste `url`, `status` (`available`, `stale`, `unavailable`), son deneme `checkedAt`, son başarı `fetchedAt` veya `null`, `itemCount`.
+- `AnnouncementFeed`: `items`, `sources`, genel kontrol `checkedAt` ve `refreshAfterSeconds` (`300`).
+- Geçersiz/eksik ya da gelecekteki yayın tarihi için bugünün tarihi üretilmez; kayıt elenir. Liste yayın tarihine göre azalan sıralanır ve yinelenen kaynak bağlantıları ayıklanır.
+
+İçerik düz metin olarak sunulur; kaynaktan gelen HTML, JavaScript veya MDX çalıştırılmaz. Hatalı tarih/URL/biçim kayıtları güvenle elenir. Bir kaynağın hatası diğer kaynakta doğrulanan duyuruları kaldırmaz. Hata ve boş liste aynı anlama gelmez; eski veri kullanılabiliyorsa yaşı ve erişim hatası açıkça gösterilir. Son başarılı sunucu belleği veya açık tarayıcı kopyası en çok 24 saat korunur; eski API önbelleği daha yeni görüntülenen kaydın üzerine yazılmaz. Bellek kopyası kalıcı veritabanı veya her sunucu instance'ında ortak geçmiş olarak anlatılmaz.
+
+Sunucu verisi için beş dakikalık önbellek ve hata sonrası 60 saniyelik tekrar aralığı uygulanır. Kaynak istekleri 10 saniye/2 MB ile sınırlıdır; eşzamanlı aynı kaynak isteği birleştirilir. API yanıtı `no-store` kullanır. Açık/görünür sayfa beş dakikada bir, açılışta ve yeniden görünür/odakta olduğunda kontrol eder; otomatik denemeler arasında en az 60 saniye bırakılır. “Yenile” düğmesi manuel kontrol sağlar. Yenileme yalnız duyuru verisini günceller; formu silen tam sayfa yeniden yüklemesi yapılmaz. Kaynak/parser/önbellek ve eski veri testleri geçti; son tekrar kontrolleri ile gerçek beş dakikalık tarayıcı periyodu [30 Kasım raporunda](reports/FAZ-03-ANASAYFA-DUYURU-REVIZYON.md) ayrıca izlenir. Dış kaynağın kesintisi veya geç yayını nedeniyle anlık/kesintisiz güncellik taahhüt edilmez.
+
+İşletme profili, altı hizmetin teyit durumu ve WhatsApp mesaj taslağı akışı bu revizyonla değiştirilmez. Resmî duyuru bağlantıları mesleki kişiselleştirilmiş görüş veya işletmenin ürettiği makale olarak sunulmaz.
+
 ## 1. İçerik kaynakları ve sahiplik
 
 | İçerik | Önerilen kaynak | Sorumlu faz | Yayın ilkesi |

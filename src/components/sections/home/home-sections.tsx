@@ -1,5 +1,5 @@
-import Image from "next/image";
-import { ArrowRight, BarChart3, Building2, CalendarDays, ChevronRight, ClipboardList, FileText, House, MapPin, MessageCircle, Phone, Plus, ShieldCheck, UsersRound } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, CalendarDays, ChevronRight, ClipboardList, FileText, House, MapPin, MessageCircle, Phone, Plus, ShieldCheck, UsersRound } from "lucide-react";
 import { Container } from "@/components/ui";
 import { business } from "@/config/business";
 import { getPublishedFaqs, getPublishedServices } from "@/lib/content/catalog";
@@ -8,6 +8,7 @@ import { ServiceIcon } from "@/components/content/service-content";
 import { ContactSection } from "@/components/contact/contact-section";
 import { FinancialOverview } from "./financial-overview";
 import styles from "./home.module.css";
+import summaryStyles from "./homepage-summary.module.css";
 
 export function Hero() {
   return (
@@ -20,7 +21,7 @@ export function Hero() {
           <p className={styles.heroDescription}>{business.name} ile işletmenizin ihtiyaçlarını ve mali müşavirlik hizmetinin kapsamını görüşün. Sorularınız için doğrudan iletişime geçebilirsiniz.</p>
           <div className={styles.actions}>
             <a className="ui-button ui-button--primary" href={"tel:" + business.phone.e164}>Ön görüşme için arayın <ArrowRight size={16} aria-hidden="true" /></a>
-            <a className="ui-button ui-button--secondary" href="#hizmetler">Hizmet yaklaşımı</a>
+            <Link className="ui-button ui-button--secondary" href="/hizmetler">Hizmet yaklaşımı</Link>
           </div>
           <ul className={styles.trustPoints}>
             <li><ShieldCheck size={18} aria-hidden="true" />Mesleki kimlik</li>
@@ -35,20 +36,19 @@ export function Hero() {
 }
 
 export function ServiceOverview() {
-  const verifiedServices = getPublishedServices();
+  const verifiedServices = getPublishedServices().slice(0, 3);
   return (
     <section id="hizmetler" tabIndex={-1} className={styles.services} aria-labelledby="services-heading">
       <Container>
         <div className={styles.serviceHeading}>
           <div><p className={styles.eyebrow}>HİZMETLERİMİZ</p><h2 id="services-heading">İşletmenizin ihtiyaçlarına yönelik hizmetler</h2></div>
-          <p className={styles.serviceNotice}><ShieldCheck size={15} aria-hidden="true" />Hizmetin kapsamı için doğrudan iletişime geçin.</p>
+          <Link className="ui-button ui-button--secondary" href="/hizmetler">Tüm hizmetler</Link>
         </div>
         {verifiedServices.length > 0 ? (
-          <div className={styles.serviceGrid}>{verifiedServices.map(({ id, slug, title, summary }, index) => (
+          <div className={styles.serviceGrid}>{verifiedServices.map(({ id, slug, title, summary }) => (
             <article key={id} data-service-id={id} className={styles.serviceCard}>
               <div className={styles.serviceCardTop}>
                 <span className={styles.serviceIcon} aria-hidden="true"><ServiceIcon id={id} /></span>
-                <span className={styles.cardNumber} aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
               </div>
               <h3>{title}</h3>
               <p>{summary}</p>
@@ -56,7 +56,7 @@ export function ServiceOverview() {
             </article>
           ))}</div>
         ) : (
-          <div className={styles.serviceEmpty}><p>İşletmenizin mevcut durumunu, sorularınızı ve beklediğiniz desteği {business.contactPerson} ile konuşarak başlayın.</p><a href="#iletisim">İletişim bilgileri <ArrowRight size={15} aria-hidden="true" /></a></div>
+          <div className={styles.serviceEmpty}><p>İşletmenizin mevcut durumunu, sorularınızı ve beklediğiniz desteği {business.contactPerson} ile konuşarak başlayın.</p><Link href="/iletisim">İletişim bilgileri</Link></div>
         )}
       </Container>
     </section>
@@ -64,25 +64,15 @@ export function ServiceOverview() {
 }
 
 export function AboutSection() {
-  const features = [
-    { icon: MapPin, text: business.address.locality + " / " + business.address.region },
-    { icon: Building2, text: business.legalTitle },
-    { icon: CalendarDays, text: business.experience.yearsReported + " yıllık mesleki deneyim" },
-    { icon: UsersRound, text: "Doğrudan iletişim" },
-  ];
   return (
-    <section id="hakkimizda" tabIndex={-1} className={styles.about} aria-labelledby="about-heading">
-      <Container className={styles.aboutGrid}>
-        <div className={styles.aboutContent}>
+    <section id="hakkimizda" tabIndex={-1} className={summaryStyles.about} aria-labelledby="about-heading">
+      <Container className={summaryStyles.aboutGrid}>
+        <div>
           <p className={styles.eyebrow}>HAKKIMIZDA</p><h2 id="about-heading">İşletmenize yakın mali müşavirlik</h2>
-          <p>{business.contactPerson}, {business.address.locality} / {business.address.region}’da {business.legalTitle} olarak hizmet vermektedir. İşletmenizin ihtiyaçlarını ve beklediğiniz desteğin kapsamını doğrudan kendisiyle konuşabilirsiniz.</p>
-          <ul className={styles.aboutFeatures}>{features.map(({ icon: Icon, text }) => <li key={text}><Icon size={19} aria-hidden="true" /><span>{text}</span></li>)}</ul>
-          <a className={styles.aboutLink} href="/hakkimizda">Asiye Örs hakkında <ArrowRight size={14} aria-hidden="true" /></a>
         </div>
-        <div className={styles.aboutVisual}>
-          <Image src="/images/office-documents-r2.png" alt="Temsili belge ve kalem kompozisyonu; gerçek büro fotoğrafı değildir." fill sizes="(max-width: 767px) 100vw, 45vw" />
-          <p className={styles.aboutExperience}><BarChart3 size={30} aria-hidden="true" /><span><strong>{business.experience.yearsReported} YIL</strong><small>Mesleki deneyim</small></span></p>
-          <span className={styles.photoLabel}>Temsili görsel</span>
+        <div className={summaryStyles.aboutCopy}>
+          <p>{business.contactPerson}, {business.address.locality} / {business.address.region}’da {business.legalTitle} olarak hizmet vermektedir.</p>
+          <Link className="ui-button ui-button--secondary" href="/hakkimizda">Asiye Örs’ü tanıyın</Link>
         </div>
       </Container>
     </section>

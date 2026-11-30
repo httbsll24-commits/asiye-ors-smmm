@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-11-30T07:24:48.4054074Z",
+  "target": "local-production",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/neden-biz",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/iletisim",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/duyurular",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/hakkimizda",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/hizmetler",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    },
+    {
+      "path": "/sikca-sorulan-sorular",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "h1Count": 1
+    }
+  ],
+  "announcements": {
+    "status": 200,
+    "cacheControl": "no-store, max-age=0",
+    "count": 30,
+    "sources": [
+      {
+        "id": "gib",
+        "label": "Gelir İdaresi Başkanlığı",
+        "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel",
+        "status": "available",
+        "checkedAt": "2026-11-30T07:21:44.002Z",
+        "fetchedAt": "2026-11-30T07:21:44.002Z",
+        "itemCount": 20
+      },
+      {
+        "id": "sgk",
+        "label": "Sosyal Güvenlik Kurumu",
+        "url": "https://www.sgk.gov.tr/duyuru",
+        "status": "available",
+        "checkedAt": "2026-11-30T07:21:44.947Z",
+        "fetchedAt": "2026-11-30T07:21:44.947Z",
+        "itemCount": 10
+      }
+    ],
+    "refreshAfterSeconds": 300
+  }
+}

@@ -1,0 +1,33 @@
+.feed { min-inline-size: 0; }
+.preview { padding-block: clamp(2.5rem, 4vw, 4rem); background: var(--background-blue); }
+.heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-block-end: 1.5rem; }
+.heading h2 { margin-block-start: .35rem; font-size: var(--type-subheading); }
+.eyebrow { color: var(--accent-text); font-size: .875rem; font-weight: 600; letter-spacing: .06em; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-block-end: 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filters button, .refresh { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-block-size: 2.75rem; padding: .5rem 1rem; border: 1px solid var(--border-control); border-radius: var(--radius-small); background: white; color: var(--brand-primary); font-size: .9375rem; font-weight: 600; cursor: pointer; transition: background var(--motion-fast), color var(--motion-fast), box-shadow var(--motion-fast); }
+.filters button[aria-pressed="true"] { background: var(--brand-primary); color: white; border-color: var(--brand-primary); }
+.filters button:hover, .refresh:hover { background: var(--brand-hover); color: white; border-color: var(--brand-hover); box-shadow: 0 3px 8px #163a701a; }
+.refresh:disabled { background: var(--background-disabled); color: var(--text-secondary); cursor: wait; box-shadow: none; }
+.sourceStatus { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; margin: 0 0 1.25rem; list-style: none; }
+.sourceStatus li { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; font-size: .875rem; color: var(--text-secondary); }
+.sourceStatus a { display: inline-flex; align-items: center; gap: .25rem; min-block-size: 2.75rem; font-weight: 600; }
+.sourceStatus [data-source-status="stale"], .sourceStatus [data-source-status="unavailable"] { color: var(--accent-text); }
+.list { display: grid; gap: 1rem; padding: 0; margin: 0; list-style: none; }
+.card { position: relative; display: flex; flex-direction: column; min-inline-size: 0; padding: clamp(1.25rem, 2vw, 1.75rem); border: 1px solid var(--border-subtle); border-radius: var(--radius-medium); background: var(--background-surface); transition: border-color var(--motion-normal), box-shadow var(--motion-normal); }
+.card:hover, .card:focus-within { border-color: var(--brand-hover); box-shadow: 0 6px 20px #163a7014; }
+.cardMeta { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-block-end: .875rem; font-size: .875rem; color: var(--text-secondary); }
+.badge { display: inline-block; padding: .2rem .65rem; border-radius: .3rem; background: var(--background-blue); color: var(--brand-primary); font-weight: 600; }
+.cardHeading { font-size: 1.0625rem; line-height: 1.6; text-wrap: initial; }
+.cardHeading a { text-decoration: none; }
+.cardHeading a::after { position: absolute; inset: 0; border-radius: var(--radius-medium); content: ""; }
+.cardHeading a:focus-visible { outline: none; }
+.cardHeading a:focus-visible::after { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
+.cardAction { display: inline-flex; align-items: center; gap: .5rem; margin-block-start: auto; padding-block-start: 1.25rem; color: var(--brand-primary); font-weight: 600; font-size: .875rem; }
+.card:hover .cardAction { color: var(--brand-hover); text-decoration: underline; text-underline-offset: .25rem; }
+.refreshNote, .empty p + p { margin-block-start: 1.5rem; color: var(--text-secondary); font-size: .875rem; line-height: 1.8; }
+.empty, .loading { padding: 1.5rem; border: 1px solid var(--border-subtle); border-radius: var(--radius-small); background: var(--background-surface); font-size: 1rem; }
+.warning { margin-block-end: 1rem; padding: 1rem; border-inline-start: 3px solid var(--accent-primary); background: var(--accent-surface); color: var(--accent-text); font-size: .9375rem; }
+.srOnly { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 48rem) { .previewList { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .card, .filters button, .refresh { transition: none; } }

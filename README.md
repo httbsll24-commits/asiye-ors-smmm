@@ -1,10 +1,12 @@
 # Asiye Örs SMMM
 
+**30 Kasım 2026 revizyonu:** Ana sayfa kısa bir genel bakışa indirildi: hero, kur şeridi, en çok üç hizmet özeti, tek paragraflık kurumsal özet, en çok üç duyuru ve iletişim çağrısı. Ayrıntılar `/neden-biz`, `/bilgi-merkezi`, `/duyurular` ve `/iletisim` gerçek rotalarından açılır; tam form, SSS, süreç ve takvim ana sayfada yinelenmez. GİB/SGK duyuruları resmî kaynaklardan alınır; açık sayfa beş dakikada bir ve görünürlük/odak dönüşünde yeni veriyi kontrol eder. Kaynak hatası/son başarılı veri ayrı gösterilir. 82/82 test, ilk tip/lint/build ve gerçek tarayıcı kontrolleri geçti; son yardımcı düzeltme sonrası tekrar tip/lint/build de geçti. Gerçek beş dakikalık periyot gözlemi henüz tamamlanmadı. Kanıt ve sınırlar [revizyon raporundadır](docs/reports/FAZ-03-ANASAYFA-DUYURU-REVIZYON.md). Faz 3 **DEVAM EDİYOR** kalır.
+
 Seydişehir/Konya için geliştirilen kurumsal web sitesinde **Faz 3 — Kurumsal Sayfalar ve Hizmet Sayfaları** devam ediyor. Kurumsal sayfa, hizmet kataloğu ve SSS ortak veri kaynaklarından hazırlanır. Kullanıcı isteğiyle yapışkan başlık, günlük TCMB gösterge kurları ve GİB kaynaklı vergi takvimi bu faza alındı. **19 Kasım 2026** tarihli görsel revizyon ve WhatsApp mesaj taslağı açan iletişim formu da aynı fazın dar kapsam ekidir. **28 Kasım 2026** isteği hero arka planını sadeleştirir ve telefon görünümünde hamburger menü getirir; 18 Kasım'daki görünür yatay mobil menü tercihi tarihsel kayıt olarak korunur. Genel Faz 4/Faz 5 geçişi yapılmadı.
 
-Genel Muhasebe, Defter Tutma, Beyanname İşlemleri, Vergi Süreçleri, Şirket İşlemleri ve E-Dönüşüm başlıklarının tamamı **18 Kasım 2026 / K4** kullanıcı teyidiyle yayımlanmıştır. Özel alt işlemler ve ayrıntılı taahhütler bu başlık onayından türetilmez. Kur şeridi TCMB'nin tarihli günlük gösterge bültenini alış/satış bilgileriyle sunar; bunlar anlık piyasa fiyatları değildir. Kayar görünüm duraklatılabilir, hover/odakta durur ve azaltılmış hareket tercihinde sabit listeye geçer. Vergi takvimi GİB verilerini kullanır; kaynak erişilemediğinde açıklama ve resmî kaynak bağlantısı gösterilir. Duyurular henüz yayımlanmamıştır. Mali panel genel bilgilendirme sunar. Form, doldurulmuş WhatsApp mesaj taslağı açar; harita entegrasyonu yoktur.
+Genel Muhasebe, Defter Tutma, Beyanname İşlemleri, Vergi Süreçleri, Şirket İşlemleri ve E-Dönüşüm başlıklarının tamamı **18 Kasım 2026 / K4** kullanıcı teyidiyle yayımlanmıştır. Özel alt işlemler ve ayrıntılı taahhütler bu başlık onayından türetilmez. Kur şeridi TCMB'nin tarihli günlük gösterge bültenini alış/satış bilgileriyle sunar; bunlar anlık piyasa fiyatları değildir. Kayar görünüm duraklatılabilir, hover/odakta durur ve azaltılmış hareket tercihinde sabit listeye geçer. Vergi takvimi GİB verilerini kullanır; kaynak erişilemediğinde açıklama ve resmî kaynak bağlantısı gösterilir. Resmî duyuruların yeni uygulaması ve doğrulaması 30 Kasım revizyonunda izlenir. Mali panel genel bilgilendirme sunar. Form, doldurulmuş WhatsApp mesaj taslağı açar; harita entegrasyonu yoktur.
 
-Faz 2'nin tarihsel görünümü [tasarım karşılaştırmasında](docs/reports/FAZ-02-TASARIM-KARSILASTIRMA.md), 19 Kasım teslimi [görsel revizyon raporunda](docs/reports/FAZ-03-GORSEL-REVIZYON.md), güncel çalışma [28 Kasım hero ve mobil menü revizyon raporunda](docs/reports/FAZ-03-HERO-MOBIL-MENU-REVIZYON.md) izlenir. 28 Kasım'da yeni kaynaklarla 53/53 test, tip/lint ve gerçek tarayıcı incelemesi geçti; production build sonucu bekleniyor. Önceki testler yeni revizyonun başarısı sayılmaz.
+Faz 2'nin tarihsel görünümü [tasarım karşılaştırmasında](docs/reports/FAZ-02-TASARIM-KARSILASTIRMA.md), 19 Kasım teslimi [görsel revizyon raporunda](docs/reports/FAZ-03-GORSEL-REVIZYON.md), hero/menü teslimi [28 Kasım revizyon raporunda](docs/reports/FAZ-03-HERO-MOBIL-MENU-REVIZYON.md) izlenir. 28 Kasım hero/menü kaynaklarında 53/53 test, tip/lint, production build ve gerçek tarayıcı incelemesi geçti. Build ilk iki çalıştırmada mevcut Next.js güvenlik hatırlatmasıyla exit 1, aynı kaynaklardaki üçüncü çalıştırmada exit 0 verdi; o teslimde uyarı sürüyor ve paketler değiştirilmemişti. Ek SSR/HTTP denemeleri tamamlanamadı; JavaScript kapalı geri dönüş kaynakta incelendi. Yayın için hazırlanan güvenlik yaması ve onun yeni testleri aşağıdaki ayrı yayın kaydında izlenir; önceki sonuçlar yama sonrası başarı sayılmaz.
 
 Fazların kapsamı, görev durumu ve kullanıcı onayı [PROJECT_PLAN.md](PROJECT_PLAN.md) üzerinden takip edilir. Faz 0 analiz belgeleri [docs](docs/) altında korunur.
 
@@ -14,20 +16,30 @@ Kurumsal/içerik HTTP kontrolü, çalışan production sunucusuna karşı `$env:
 
 Ortak navigasyon [src/config/navigation.ts](src/config/navigation.ts) içindedir. `enabled` ve `currentHref`, mevcut çalışan rota/bölüm hedeflerini belirler; `futureHref` ve `phase` gelecekteki rota planını kaydeder. Kurumsal, hizmet ve SSS sayfalarıyla vergi takviminin mevcut rotaları kullanılır; yayımlanmamış bilgi/duyuru detayları için kırık bağlantı üretilmez. Planlanan bir rota veya faz numarası kullanıcı geçiş onayı anlamına gelmez.
 
+## GitHub ve Vercel yayın durumu — 28 Kasım 2026
+
+Kullanıcı mevcut sürümün GitHub deposuna aktarılmasını ve Vercel'de canlı yayımlanmasını açıkça istedi. Bu dar yayın yetkisi gerekli Git/push/deploy ve yayın doğrulamasını kapsar; Faz 3'ün içerik kabulü veya Faz 4–7 için genel geçiş onayı değildir. Güncel işlem ve sonuçlar [GitHub–Vercel yayın raporunda](docs/reports/GITHUB-VERCEL-YAYIN-RAPORU.md) izlenir.
+
+Yerel Git deposu `main` dalındadır; `origin`, [httbsll24-commits/asiye-ors-smmm](https://github.com/httbsll24-commits/asiye-ors-smmm) deposuna ayarlıdır. **30 Kasım kontrolünde `origin/main`, `3b825aea31975fa88f537ea9f96dadf7e33af10c` commit'ini gösterir; önceki iki commit artık uzaktadır.** Yeni ana sayfa/duyuru revizyonu, güvenlik yaması ve yayın metadata hazırlığı henüz commit/push edilmedi. 28 Kasım raporundaki boş uzak depo bilgisi o eski kayıt anına aittir. Vercel `hatice3` takım erişimi çözüldü. Mevcut eski `3b825ae` production deployment READY; [mevcut canlı adres](https://asiye-ors-smmm.vercel.app) HTTP 200. Node.js proje ayarı 24.x oldu. Yeni revizyonun push/deployment ve canlı doğrulaması henüz tamamlanmadı; eski production yeni revizyonun yayın başarısı sayılmaz.
+
+Vercel için hedef çalışma zamanı **Node.js 24.x**, uygulama tipi **Next.js**'tir; bu ayarların deployment üzerindeki doğrulaması beklenmektedir. Mevcut WhatsApp taslak akışı için uygulamaya ait e-posta/SMTP/API sırrı gerekmez. GitHub/Vercel hesap bağlantısının yetkilendirilmesi, uygulama ortam sırrından ayrı bir erişim işlemidir. Hedef özel domain `asiyeorssmm.com.tr` kullanıcı beyanıdır; domainin bağlandığı, DNS/HTTPS'in çalıştığı veya üretim canonical/indeksleme ayarlarının doğrulandığı henüz iddia edilmez.
+
 ## Çalışma ortamı ve sürümler
 
 Çalışma ortamı **Node.js 24.19.0** ve **npm 11.17.0** kullanır. `package.json`, Node.js 24 ve npm 11 ana sürümlerini gerektirir; paket sürümleri sabitlenmiş, kurulum kaydı `package-lock.json` dosyasına alınmıştır. Faz 2'de yeni bağımlılık kurulmadı.
 
 | Teknoloji | Sürüm | Kullanım |
 | --- | --- | --- |
-| Next.js | 16.4.3 | App Router, yerel önizleme ve üretim build'i |
+| Next.js | 16.4.6 | App Router; güvenlik yaması kurulu |
 | React / React DOM | 19.3.1 | Arayüz |
 | TypeScript | 6.0.3 | Sıkı tip kontrolü |
 | Tailwind CSS / PostCSS eklentisi | 4.3.3 | Tasarım tokenları ve stil altyapısı |
 | PostCSS | 8.5.32 | CSS işleme |
 | Lucide React | 1.63.0 | İkonlar |
 | ESLint | 9.39.5 | Kod denetimi |
-| eslint-config-next | 16.4.3 | Next.js denetim kuralları |
+| eslint-config-next | 16.4.6 | Next.js ile eşleşen sabit sürüm |
+
+Yayın hazırlığında Next.js ve `eslint-config-next` **16.4.6** kuruldu. 30 Kasım'da 82/82 test, ilk tip/lint ve production build geçti; önceki Next.js güvenlik hatırlatması yeni build'de görülmedi. Son yardımcı düzeltme sonrası tekrar tip/lint/build de geçti. `npm audit fix --ignore-scripts`, doğrudan sürümleri/manifesti değiştirmeden uyumlu geçişli geliştirme bağımlılıklarını güncelledi. Ardından `npm audit --json` ve `npm audit --omit=dev --json` **0 güvenlik açığı**, `npm ls --depth=0` exit 0 verdi. Önceki tarihli sonuçlar korunur; son revizyonun doğrulama sınırları kendi raporundadır.
 
 TypeScript 7 ile mevcut ESLint araçlarının API uyumsuzluğu ve ESLint 10'un mevcut araçların peer bağımlılıklarıyla uyuşmazlığı nedeniyle uyumlu dallardaki TypeScript 6.0.3 ve ESLint 9.39.5 seçilmiştir. **Bakım notu:** npm, ESLint 9 için destek sonu/deprecated bildirimi göstermektedir. Uyumlu araç zinciri destek sağladığında yükseltme yeniden değerlendirilmeli ve proje kontrolleri çalıştırılmalıdır. Faz 1 son kurulumundaki `npm audit` sonucu **0 güvenlik açığıdır**; bu kayıt ilgili kurulum zamanına aittir.
 
@@ -60,7 +72,7 @@ npm.cmd run build
 npm.cmd start
 ```
 
-Kurumsal içerikler mümkün olduğunda statik üretilir; TCMB/GİB verileri sunucuda alınır. Proje `output: "export"` moduna zorlanmamıştır. WhatsApp formu istemcide taslak bağlantısı oluşturur. Önizlemede `noindex, nofollow` metadata ayarı vardır; gerçek yayın öncesinde bu ayar Faz 6 SEO kontrollerinde yeniden ele alınmalıdır.
+Kurumsal içerikler mümkün olduğunda statik üretilir; TCMB/GİB verileri sunucuda alınır. Proje `output: "export"` moduna zorlanmamıştır. WhatsApp formu istemcide taslak bağlantısı oluşturur. Önizlemenin `noindex, nofollow` metadata kaydı korunur; yetkilendirilmiş canlı yayın için gerçek üretim URL'si, canonical ve indeksleme davranışı ayrıca doğrulanacaktır. Bu dar yayın kontrolü genel Faz 6 başlangıcı değildir.
 
 ## Arayüz kontrolünü yeniden çalıştırma
 
@@ -148,4 +160,4 @@ Kaynak bağlantısı `master` dalını izlediği için ileride farklı dosya dö
 4. Faz sonunda görev durumları plana işlenir ve `docs/reports/FAZ-XX-RAPOR.md` hazırlanır. Raporda tamamlanan görevler, dosyalar, geliştirmeler, testler, sorun/çözümler, eksikler ve sonraki fazın işleri bulunur.
 5. Kullanıcıdan açık geçiş onayı istenir ve çalışma durdurulur. Onay beklerken sonraki fazın kodları/dosyaları oluşturulmaz, paketleri yüklenmez. Düzeltme istenirse mevcut fazın düzeltmesi ve güncel raporu önce tamamlanır.
 
-Git deposu başlatılmamış, commit veya push yapılmamıştır. [.gitignore](.gitignore), bağımlılıkları, build çıktısını, yerel önbelleği ve gizli ortam dosyalarını dışarıda bırakacak şekilde hazırdır.
+Git deposu başlatılmıştır; `main` dalı, `origin` ve yerel commitler yukarıdaki yayın kaydındadır. Push ve Vercel deployment bu kaydın hazırlandığı anda henüz tamamlanmadı. [.gitignore](.gitignore), bağımlılıkları, build çıktısını, yerel önbelleği ve gizli ortam dosyalarını dışarıda bırakacak şekilde hazırdır. Yerel geliştirme için yukarıdaki `npm.cmd ci` ve `npm.cmd run dev` komutları kullanılır; yayın işleminin tamamlanması yerel önizlemenin ön koşulu değildir.

@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-30",
+  "target": "local production build, Next.js 16.4.6",
+  "tests": {
+    "unitPassed": 82,
+    "unitFailed": 0,
+    "typecheckExit": 0,
+    "lintExit": 0,
+    "buildExit": 0,
+    "npmAuditVulnerabilities": 0,
+    "npmProductionAuditVulnerabilities": 0
+  },
+  "homepage": {
+    "h1Count": 1,
+    "serviceCards": 3,
+    "announcementCards": 3,
+    "mainForm": false,
+    "removedDetailedSections": [
+      "neden-biz",
+      "surec",
+      "sikca-sorulan-sorular",
+      "vergi-takvimi",
+      "iletisim"
+    ]
+  },
+  "responsive": [
+    {
+      "path": "/",
+      "width": 320,
+      "overflow": false,
+      "hamburger": true
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "overflow": false,
+      "hamburger": true
+    },
+    {
+      "path": "/",
+      "width": 640,
+      "overflow": false,
+      "hamburger": true
+    },
+    {
+      "path": "/",
+      "width": 767,
+      "overflow": false,
+      "hamburger": true
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "overflow": false,
+      "hamburger": false
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "overflow": false,
+      "hamburger": false
+    },
+    {
+      "path": "/",
+      "width": 1280,
+      "overflow": false,
+      "hamburger": false
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "overflow": false,
+      "hamburger": false
+    },
+    {
+      "path": "/neden-biz",
+      "width": 320,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/neden-biz",
+      "width": 1440,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "width": 320,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "width": 1440,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/iletisim",
+      "width": 320,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/iletisim",
+      "width": 1440,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/duyurular",
+      "width": 320,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    },
+    {
+      "path": "/duyurular",
+      "width": 1440,
+      "overflow": false,
+      "h1Count": 1,
+      "mainCount": 1
+    }
+  ],
+  "behavior": {
+    "gibFilter": 20,
+    "sgkFilter": 10,
+    "sgkLinksOfficial": true,
+    "manualRefreshViaEnter": "success status observed",
+    "refreshFocusOutline": "rgb(29, 95, 204) solid 1.6px",
+    "mobileMenuEnter": "opened",
+    "mobileMenuEscape": "closed and focus restored",
+    "mobileContactLink": "/iletisim, dialog closed, one form",
+    "consoleErrorsAndWarnings": []
+  },
+  "periodicRefresh": {
+    "state": "awaiting timed observation",
+    "baselineSources": [
+      "2026-11-30T07:31:29.373Z",
+      "2026-11-30T07:31:31.601Z"
+    ],
+    "visibility": "visible"
+  },
+  "screenshots": "Native browser screenshots inspected inline; no disk screenshot path claimed."
+}

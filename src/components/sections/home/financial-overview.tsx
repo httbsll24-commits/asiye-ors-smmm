@@ -8,7 +8,7 @@ const months = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl",
 
 export function FinancialOverview() {
   const info = [
-    { icon: MapPin, label: "Hizmet bölgesi", value: business.address.locality, href: "#iletisim", action: "Konum bilgisi" },
+    { icon: MapPin, label: "Hizmet bölgesi", value: business.address.locality, href: "/iletisim", action: "Konum bilgisi" },
     { icon: UserRound, label: "Mesleki unvan", value: "SMMM", href: "/hakkimizda", action: "Mesleki kimlik" },
     { icon: CalendarDays, label: "Görüşme kapsamı", value: "Birlikte değerlendirme", href: "/hizmetler", action: "Hizmetleri incele" },
     { icon: PieChart, label: "İletişim", value: "Telefonla görüşme", href: `tel:${business.phone.e164}`, action: "Telefonla ulaş" },
@@ -45,7 +45,7 @@ export function FinancialOverview() {
           </Link>
         </div>
         <div className={interactionStyles.highlightCard}>
-          <a href="#iletisim" className={interactionStyles.highlightLink}>
+          <a href="/iletisim" className={interactionStyles.highlightLink}>
             <MapPin size={23} aria-hidden="true" />
             <p><strong>{business.address.locality}</strong><span>Yerel büro</span><small className={interactionStyles.actionLabel}>İletişim bilgisi<ArrowUpRight size={11} aria-hidden="true" /></small></p>
           </a>
@@ -65,9 +65,9 @@ export function FinancialOverview() {
       </div>
       <div className={`${styles.overviewRows} ${interactionStyles.rows} ${interactionStyles.reveal} ${interactionStyles.revealRows}`}>
         <h3>Görüşmede ele alınabilecek konular</h3>
-        <div className={interactionStyles.row}><a href="#surec" className={interactionStyles.rowLink}><FileCheck2 size={15} aria-hidden="true" /><span>İhtiyaç ve öncelikler</span><em>Görüşme</em><small>Sorularınızı paylaşın</small></a></div>
+        <div className={interactionStyles.row}><a href="/neden-biz#surec" className={interactionStyles.rowLink}><FileCheck2 size={15} aria-hidden="true" /><span>İhtiyaç ve öncelikler</span><em>Görüşme</em><small>Sorularınızı paylaşın</small></a></div>
         <div className={interactionStyles.row}><Link href="/hizmetler" className={interactionStyles.rowLink}><ClipboardList size={15} aria-hidden="true" /><span>Hizmetin kapsamı</span><em>Değerlendirme</em><small>Ayrıntıları görüşün</small></Link></div>
-        <div className={interactionStyles.row}><a href="#iletisim" className={interactionStyles.rowLink}><PieChart size={15} aria-hidden="true" /><span>İletişim bilgileri</span><em>Telefon</em><small>{business.address.locality} / {business.address.region}</small></a></div>
+        <div className={interactionStyles.row}><a href="/iletisim" className={interactionStyles.rowLink}><PieChart size={15} aria-hidden="true" /><span>İletişim bilgileri</span><em>Telefon</em><small>{business.address.locality} / {business.address.region}</small></a></div>
       </div>
       <p className={`${styles.overviewNote} ${interactionStyles.reveal} ${interactionStyles.revealNote}`}>Temsili bilgi panelidir; kişisel mali kayıt veya canlı işlem durumu içermez.</p>
     </aside>

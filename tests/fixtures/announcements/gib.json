@@ -1,0 +1,23 @@
+{
+  "resultContainer": {
+    "content": [
+      {
+        "id": 19611,
+        "deleted": false,
+        "status": 2,
+        "title": "12059 Sayılı Cumhurbaşkanı Kararı Resmi Gazete'de Yayımlandı",
+        "slug": "19611_12059_sayili_cumhurbaskani_karari_resmi_gazetede_yayimlandi",
+        "startdate": "2026-11-30T09:45:00"
+      },
+      {
+        "id": 19599,
+        "deleted": false,
+        "status": 2,
+        "title": "22 Aralık 2026 Tarihinde Sözleşmeli Koruma ve Güvenlik Görevlisi Giriş Sınavı Yapılacaktır",
+        "slug": "19599_22_aralik_2026_tarihinde_sozlesmeli_koruma_ve_guvenlik_gorevlisi_giris_sinavi_yapilacaktir",
+        "startdate": "2026-11-27T15:05:00"
+      }
+    ]
+  },
+  "status": 200
+}

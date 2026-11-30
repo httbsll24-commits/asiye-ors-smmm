@@ -1418,5 +1418,12 @@
   "limits": [
     "IAB Chromium development preview; no physical-device/Safari/screen-reader run",
     "No-JS fallback reviewed in source; browser JavaScript disabling not emulated"
-  ]
+  ],
+  "finalPreview": {
+    "heroHeading": "Seydişehir’deİşletmenize YakınMali Müşavirlik",
+    "heroImages": 0,
+    "title": "Seydişehir Mali Müşavir | Asiye Örs SMMM",
+    "url": "http://127.0.0.1:3000/"
+  },
+  "previewRecovery": "Local server restarted; working preview verified in a new tab."
 }
