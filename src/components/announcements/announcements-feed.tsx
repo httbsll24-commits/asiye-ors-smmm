@@ -54,17 +54,24 @@ export function AnnouncementsFeed({ initialFeed, preview = false }: {
   }, []);
 
   useEffect(() => {
+    let disposed = false;
+    let timer: number;
     const whenVisible = () => {
       if (document.visibilityState === "visible") void refresh();
     };
+    const poll = async () => {
+      if (document.visibilityState === "visible") await refresh();
+      // Start the next interval after the response: a five-minute source cache
+      // must expire before the next poll, including a slow initial request.
+      if (!disposed) timer = window.setTimeout(() => void poll(), 300_000);
+    };
     // Also refresh when revisiting a page retained in the client router cache.
-    const initialCheck = window.setTimeout(whenVisible, 0);
-    const interval = window.setInterval(whenVisible, 300_000);
+    timer = window.setTimeout(() => void poll(), 0);
     window.addEventListener("focus", whenVisible);
     document.addEventListener("visibilitychange", whenVisible);
     return () => {
-      window.clearInterval(interval);
-      window.clearTimeout(initialCheck);
+      disposed = true;
+      window.clearTimeout(timer);
       window.removeEventListener("focus", whenVisible);
       document.removeEventListener("visibilitychange", whenVisible);
       activeRequest.current?.abort();
@@ -78,7 +85,7 @@ export function AnnouncementsFeed({ initialFeed, preview = false }: {
   const CardHeading = preview ? "h3" : "h2";
 
   return (
-    <div className={styles.feed} data-announcements-feed data-preview={preview}>
+    <div className={styles.feed} data-announcements-feed data-preview={preview} data-last-check={feed.checkedAt}>
       {!preview && (
         <div className={styles.toolbar}>
           <div className={styles.filters} role="group" aria-label="Duyuru kaynağı">
