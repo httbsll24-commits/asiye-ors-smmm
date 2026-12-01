@@ -21,36 +21,44 @@ export function AnnouncementsFeed({ initialFeed, preview = false }: {
   const [transportFailed, setTransportFailed] = useState(false);
   const [refreshNotice, setRefreshNotice] = useState("");
   const activeRequest = useRef<AbortController | null>(null);
+  const pendingOperation = useRef<Promise<void> | null>(null);
   const lastAttempt = useRef(0);
 
-  const refresh = useCallback(async (manual = false) => {
-    if (activeRequest.current || (!manual && Date.now() - lastAttempt.current < 60_000)) return;
+  const refresh = useCallback((manual = false) => {
+    if (pendingOperation.current) return pendingOperation.current;
+    if (!manual && Date.now() - lastAttempt.current < 60_000) return;
     const controller = new AbortController();
     activeRequest.current = controller;
     lastAttempt.current = Date.now();
     setRefreshing(true);
-    try {
-      const response = await fetch("/api/duyurular", {
-        cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(25_000)]),
-      });
-      if (!response.ok) throw new Error("Announcements unavailable");
-      const incoming: AnnouncementFeed = await response.json();
-      if (!Array.isArray(incoming.items) || !Array.isArray(incoming.sources)) throw new Error("Invalid feed");
-      setFeed((previous) => retainLastAnnouncements(previous, incoming));
-      setTransportFailed(false);
-      if (manual) setRefreshNotice("Duyuru kontrolü tamamlandı. Kaynak durumları aşağıda gösteriliyor.");
-    } catch {
-      if (!controller.signal.aborted) {
-        setTransportFailed(true);
-        setFeed((previous) => markAnnouncementTransportFailure(previous, Date.now()));
-        if (manual) setRefreshNotice("Duyurular yenilenemedi. Lütfen yeniden deneyin veya resmî kaynakları açın.");
+    const operation = (async () => {
+      try {
+        const response = await fetch("/api/duyurular", {
+          cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(25_000)]),
+        });
+        if (!response.ok) throw new Error("Announcements unavailable");
+        const incoming: AnnouncementFeed = await response.json();
+        if (controller.signal.aborted) return;
+        if (!Array.isArray(incoming.items) || !Array.isArray(incoming.sources)) throw new Error("Invalid feed");
+        setFeed((previous) => retainLastAnnouncements(previous, incoming));
+        setTransportFailed(false);
+        if (manual) setRefreshNotice("Duyuru kontrolü tamamlandı. Kaynak durumları aşağıda gösteriliyor.");
+      } catch {
+        if (!controller.signal.aborted) {
+          setTransportFailed(true);
+          setFeed((previous) => markAnnouncementTransportFailure(previous, Date.now()));
+          if (manual) setRefreshNotice("Duyurular yenilenemedi. Lütfen yeniden deneyin veya resmî kaynakları açın.");
+        }
       }
-    } finally {
+    })().finally(() => {
       if (activeRequest.current === controller) {
         activeRequest.current = null;
+        pendingOperation.current = null;
         if (!controller.signal.aborted) setRefreshing(false);
       }
-    }
+    });
+    pendingOperation.current = operation;
+    return operation;
   }, []);
 
   useEffect(() => {
@@ -76,6 +84,7 @@ export function AnnouncementsFeed({ initialFeed, preview = false }: {
       document.removeEventListener("visibilitychange", whenVisible);
       activeRequest.current?.abort();
       activeRequest.current = null;
+      pendingOperation.current = null;
       lastAttempt.current = 0;
     };
   }, [refresh]);

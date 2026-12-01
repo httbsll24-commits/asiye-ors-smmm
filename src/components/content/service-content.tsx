@@ -49,7 +49,7 @@ export function ServiceDetailContent({ service }: Readonly<{ service: ServiceRec
         <div className={styles.detailBody}>
           <p className={styles.intro}>{service.intro}</p>
           <section id="hizmet-kapsami" aria-labelledby="scope-heading">
-            <h2 id="scope-heading">Hizmetin kapsamı</h2>
+            <h2 id="scope-heading">Görüşmede netleştirilecek konular</h2>
             <ul className={styles.checkList}>{service.scopeItems.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <section id="kimler-icin" aria-labelledby="audience-heading">
@@ -57,7 +57,7 @@ export function ServiceDetailContent({ service }: Readonly<{ service: ServiceRec
             <ul className={styles.checkList}>{service.audience.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
           <section id="hizmet-sureci" aria-labelledby="process-heading">
-            <h2 id="process-heading">Görüşme ve çalışma adımları</h2>
+            <h2 id="process-heading">İlk görüşmeye hazırlık</h2>
             <ol className={styles.processList}>{service.processSteps.map((step, index) => (
               <li key={step.title}><span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><div><h3>{step.title}</h3><p>{step.description}</p></div></li>
             ))}</ol>

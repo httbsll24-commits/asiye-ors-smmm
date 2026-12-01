@@ -65,7 +65,12 @@ test("onaylı slug hizmeti açar; olmayan veya geçersiz slug açılmaz", () => 
   for (const service of serviceCatalog) {
     assert.equal(getPublishedServiceBySlug(service.slug, today)?.id, service.id);
     assert.equal(getPublishedServiceBySlug(service.slug, "2026-11-17"), undefined);
-    assert.equal(getServiceFaqs(service, today).length, 2);
+    assert.deepEqual(
+      new Set(getServiceFaqs(service, today).map((faq) => faq.id)),
+      new Set(service.faqIds),
+    );
+    assert.equal(service.faqIds.includes("ilk-gorusme"), true);
+    assert.equal(service.faqIds.includes("hizmet-kapsami"), true);
     assert.deepEqual(getRelatedServices(service, today), []);
   }
   assert.equal(getPublishedServiceBySlug("olmayan-hizmet", today), undefined);
