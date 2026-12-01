@@ -1,0 +1,99 @@
+{
+  "checkedAt": "2026-11-30T07:34:22.5434340Z",
+  "target": "Vercel production",
+  "commit": "b8b4e6af38d4fad4b0a6aab51b29fef6614ed454",
+  "deployment": "dpl_H7tR2xqKW2BC8Z6bXKk6y1qjy1fc",
+  "url": "https://asiye-ors-smmm.vercel.app",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/neden-biz",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/neden-biz",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/bilgi-merkezi",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/iletisim",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/iletisim",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/duyurular",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/duyurular",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/hakkimizda",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hakkimizda",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/hizmetler",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler",
+      "robots": "index, follow"
+    },
+    {
+      "path": "/sikca-sorulan-sorular",
+      "status": 200,
+      "finalHost": "asiye-ors-smmm.vercel.app",
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/sikca-sorulan-sorular",
+      "robots": "index, follow"
+    }
+  ],
+  "announcements": {
+    "status": 200,
+    "cacheControl": "no-store, max-age=0",
+    "count": 30,
+    "sources": [
+      {
+        "id": "gib",
+        "label": "Gelir İdaresi Başkanlığı",
+        "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel",
+        "status": "available",
+        "checkedAt": "2026-11-30T07:34:19.462Z",
+        "fetchedAt": "2026-11-30T07:34:19.462Z",
+        "itemCount": 20
+      },
+      {
+        "id": "sgk",
+        "label": "Sosyal Güvenlik Kurumu",
+        "url": "https://www.sgk.gov.tr/duyuru",
+        "status": "available",
+        "checkedAt": "2026-11-30T07:34:19.48Z",
+        "fetchedAt": "2026-11-30T07:34:19.48Z",
+        "itemCount": 10
+      }
+    ],
+    "refreshAfterSeconds": 300
+  }
+}

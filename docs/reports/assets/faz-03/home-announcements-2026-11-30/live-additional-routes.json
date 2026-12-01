@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/hizmetler/genel-muhasebe",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/hizmetler/defter-tutma",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/hizmetler/beyanname-islemleri",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/hizmetler/vergi-surecleri",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/hizmetler/sirket-islemleri",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/hizmetler/e-donusum",
+    "status": 200,
+    "h1": 1
+  },
+  {
+    "path": "/vergi-takvimi",
+    "status": 200,
+    "h1": 1
+  }
+]

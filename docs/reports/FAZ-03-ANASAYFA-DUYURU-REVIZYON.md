@@ -1,5 +1,21 @@
 # FAZ 3 — ANA SAYFA VE RESMÎ DUYURU REVİZYONU
 
+## 1 Aralık kapanış sonucu
+
+Durum: **TAMAMLANDI — F3-15 KAPANDI; FAZ 3 ONAY BEKLİYOR**.
+
+Kısa ana sayfa, ayrı menü rotaları ve resmî GİB/SGK duyuru akışı tamamlandı. Son otomatik kontrol düzeltmesinde1 Aralık kaynağı82/82 test, ayrı TypeScript, tam lint ve production build geçti; GitHub/Vercel production,15canlı rota/metadata/API ve altı hizmetin güncel genel metinleri doğrulandı.
+
+Gerçek otomatik çevrimde baseline checkedAt `2026-12-01T12:54:14.647Z`; son alımlar GİB `12:53:36.122Z`, SGK `12:53:36.164Z` idi. Manuel yenileme/odak/navigasyon işlemi yapılmadan otomatik checkedAt `12:58:37.351Z`, yeni alımlar GİB `12:58:37.351Z` ve SGK `12:58:37.101Z` oldu. Kaynak alım farkları 301229ms/300937ms; iki kaynak available. SGK filtresi 10 kartla, aynı URL ve görünür belgeyle korundu; konsol hata/uyarı listeleri boş. Bu, tam sayfa yeniden yüklenmeden yeni veri alınmasını gerçek çevrimde doğrular. SaatlerUTC'dir, Türkiye+3.
+
+Son kanıtlar: [browser-results.json](assets/faz-03/closure-2026-12-01/browser-results.json), [live-http-results.json](assets/faz-03/closure-2026-12-01/live-http-results.json), [runtime-review.json](assets/faz-03/closure-2026-12-01/runtime-review.json). Ayrı runtime taramasındaki tek geçici ECONNRESET kaydı ve başarılı takip kontrolleri korunur; tarayıcı konsolunun boşluğu tüm runtime kayıtlarının0 olduğu anlamına gelmez.
+
+Doğrulanan uygulama kaynağı ve kanıt alınan deployment yalnız [yayın raporunda](GITHUB-VERCEL-YAYIN-RAPORU.md), faz kapanışı [Faz 3 son raporunda](FAZ-03-RAPOR.md) tutulur. Sonuç belge commit'i bu uygulama kodunu değiştirmez. K7: özel domain satın alınmadı; Vercel URL'si güncel yayındır, domain satın alma/DNS bağlantısı kapanış ön koşulu değildir. Yeni özellik veya özel alt hizmet vaadi eklenmedi. Faz 4 kullanıcı onayı gelmeden başlatılmaz.
+## 30 Kasım uygulama ve ilk yayın kayıtları — arşiv
+
+Aşağıdaki b8b4e6a/ilk deployment ve bekleyen işler ifadeleri kendi30Kasım kayıt anlarını korur. Sonraki379zamanlama düzeltmesi ve1Aralık kapanış kaynakları için güncel yukarıdaki rapor bağlantıları esas alınır. Tarihsel JSON kanıtları yeniden etiketlenmez.
+
+
 Tarih: **30 Kasım 2026 — Europe/Istanbul**
 
 Kapsam: **Kısa ana sayfa, ayrı bölüm sayfaları ve GİB/SGK duyurularının otomatik güncellenmesi**
@@ -9,6 +25,8 @@ Durum: **UYGULANDI — 82 TEST/TİP/LİNT/BUILD VE TARAYICI KONTROLLERİ GEÇTİ
 Kullanıcı ana sayfanın kalabalığını azaltmayı, ayrıntıları kendi sayfalarında açmayı ve duyuruları GİB/SGK resmî kaynaklarından güncel tutmayı istedi. Bu açık talimat [proje planında](../../PROJECT_PLAN.md) **F3-15** olarak mevcut fazın dar kapsamına alındı. Genel Faz 4/Faz 5 geçişi yapılmadı. Önceki testler bu revizyonun kanıtı sayılmaz.
 
 **Son inceleme eki:** API bağlantısı tamamen kesildiğinde 24 saatten eski tarayıcı kopyasının süresiz kalması ve daha eski API hata durumunun gizlenmesi düzeltildi; üç anlamlı görüntüleme testi eklendi. Son kaynakta 82/82 test geçti. Bu son düzeltmenin ardından TypeScript, lint ve production build yeniden çalıştırıldı ve exit 0 verdi.
+
+**Gerçek periyot incelemesi eki:** İlk production çevriminde, ilk isteğin cevabı gelmeden kurulan sabit beş dakikalık aralığın sunucu önbelleğinin beş dakika + alım süresi dolmadan sorgu gönderebildiği görüldü. Zamanlayıcı, kontrol cevabı tamamlandıktan sonra yeni 300 saniyelik aralık başlatan ardışık `setTimeout` biçiminde düzeltildi; görünürlük/odak kontrolleri korundu. Bu küçük ek düzeltmede 82 test tekrar geçti; son lint/build, yeni kaynak SHA/deployment ve gerçek periyot gözlemi henüz tamamlanmadı. Aşağıdaki `b8b4e6a` canlı yayın kanıtları ilk yayımlanan sürüme aittir; bu ek düzeltmenin yayın başarısı sayılmaz.
 
 ## 1. Tamamlanan görevler
 
@@ -72,7 +90,7 @@ Kaynak önbelleği ve veri koruması otomatik testlerle, manuel yenileme gerçek
 | Klavye/telefon menüsü | Yenile düğmesinde yaklaşık 1,6 px mavi odak çizgisi; Enter ile açma, Escape ile kapatma/odağı geri verme ve İletişim seçildiğinde `/iletisim`e geçiş/dialog kapanması/form görünmesi geçti |
 | Tarayıcı konsolu | İncelenen akışlarda hata/uyarı listesi boş |
 | Otomatik kontrol süresi | 300 saniyelik periyot kodda; önbellek/süre mantığı testlerde doğrulandı. Gerçek beş dakika bekleme gözlemi henüz tamamlanmadı |
-| GitHub/Vercel | Eski kaynak uzakta ve eski production READY; bu yeni revizyonun push/deploy'u henüz tamamlanmadı |
+| GitHub/Vercel | Uygulama `b8b4e6a` uzak main ile eşleşir; production `dpl_H7tR2xqKW2BC8Z6bXKk6y1qjy1fc` READY; canlı sekiz rota/API/metadata doğrulandı |
 
 HTTP/API sonuçları [production-results.json](assets/faz-03/home-announcements-2026-11-30/production-results.json) dosyasında saklandı. Tarayıcı testleri yerel production sunucusunda yapıldı; bu testler yeni Vercel deployment'ı doğrulamış sayılmaz.
 
@@ -86,8 +104,8 @@ HTTP/API sonuçları [production-results.json](assets/faz-03/home-announcements-
 ## 6. Eksik kalan işler
 
 - Gerçek beş dakikalık otomatik tarayıcı kontrolünü bekleyerek gözlemlemek; yapılmazsa sınırı korumak.
-- Yeni revizyonu GitHub'a commit/push etmek ve uzak SHA'yı doğrulamak.
-- Vercel'de yeni deployment'ı, Node.js 24.x çalışma zamanını ve canlı rotalar/HTTPS/metadata durumunu doğrulamak; [yayın raporunu](GITHUB-VERCEL-YAYIN-RAPORU.md) tamamlamak.
+- Yeni uygulamanın GitHub push/uzak SHA ve Vercel production yayını tamamlandı; sonuç belgelerinin son commit'i kaydedilecek.
+- [Yayın raporu](GITHUB-VERCEL-YAYIN-RAPORU.md) tamamlandı; Node.js24.x, production READY ve canlı HTTPS/rota/metadata/API doğrulandı. Özel domain bağlantısı yapılmadı.
 - F3-03/F3-06 ayrıntılı içerik kabulü ve Faz 3 kapanışını sonuçlandırmak.
 
 ## 7. Bir sonraki fazda yapılacaklar
@@ -98,4 +116,4 @@ Sonraki genel faz başlatılmadı. Mevcut dar revizyon ve açık Faz 3 işleri t
 
 Geliştirme için `npm.cmd run dev`, adres `http://127.0.0.1:3000`. Son kaynakların production build'i alındı ve yerel production sunucusu aynı adreste açıldı. WhatsApp akışı taslak açar; yeni e-posta/SMTP veya uygulamaya ait gizli anahtar gerekmez.
 
-30 Kasım kontrolünde `origin/main`, eski kaynak `3b825aea31975fa88f537ea9f96dadf7e33af10c` commit'indedir. Vercel mevcut `asiye-ors-smmm` projesinin eski production deployment'ı READY ve [mevcut canlı adres](https://asiye-ors-smmm.vercel.app) HTTP 200'dür. Bu, yeni revizyonun yayınlandığı anlamına gelmez. Node.js ayarı 24.x'e güncellendi; yeni push/deployment sonucu ayrıca kaydedilecektir. Kullanıcının GitHub/Vercel yayın talimatı geçerlidir.
+Yeni uygulama `b8b4e6af38d4fad4b0a6aab51b29fef6614ed454` commit'i GitHub uzak main ile eşleşir. Vercel production `dpl_H7tR2xqKW2BC8Z6bXKk6y1qjy1fc` READY ve [canlı site](https://asiye-ors-smmm.vercel.app) HTTPS200. Node.js24.x, sekiz rota/doğru canonical/index-follow/tekH1 ve GİB20+SGK10 API yanıtı doğrulandı; [canlı kanıt](assets/faz-03/home-announcements-2026-11-30/live-results.json) kaydedildi. Uygulama kaynağını değiştirmeyen sonuç belgelerinin sonraki commit SHA'sı henüz yazılmaz. Özel domain bağlanmadı. Kullanıcının yayın talimatı tamamlandı; Faz3 kapanmadı.

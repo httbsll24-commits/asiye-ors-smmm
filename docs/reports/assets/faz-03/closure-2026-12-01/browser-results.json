@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-01",
+  "target": "Vercel production",
+  "commit": "ee255c8faaa9fccae99e70a6c2c56ea514753281",
+  "deployment": "dpl_FTgbAULBigPzHpF8a7HKyBjEBms7",
+  "tests": {
+    "unitPassed": 82,
+    "unitFailed": 0,
+    "typecheckExit": 0,
+    "lintExit": 0,
+    "buildExit": 0
+  },
+  "serviceResponsive": [
+    {
+      "path": "/hizmetler/genel-muhasebe",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/genel-muhasebe",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/defter-tutma",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 2
+    },
+    {
+      "path": "/hizmetler/defter-tutma",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 2
+    },
+    {
+      "path": "/hizmetler/beyanname-islemleri",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/beyanname-islemleri",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/vergi-surecleri",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 2
+    },
+    {
+      "path": "/hizmetler/vergi-surecleri",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 2
+    },
+    {
+      "path": "/hizmetler/sirket-islemleri",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/sirket-islemleri",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/e-donusum",
+      "width": 320,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    },
+    {
+      "path": "/hizmetler/e-donusum",
+      "width": 1440,
+      "h1": 1,
+      "overflow": false,
+      "questions": 3,
+      "preparationSteps": 3,
+      "faq": 3
+    }
+  ],
+  "homeResponsive": [
+    {
+      "path": "/",
+      "width": 320,
+      "overflow": false,
+      "serviceCards": 3
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "overflow": false,
+      "serviceCards": 3
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "overflow": false,
+      "serviceCards": 3
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "overflow": false,
+      "serviceCards": 3
+    }
+  ],
+  "keyboard": {
+    "mobileMenuEnter": "opened",
+    "mobileMenuEscape": "closed",
+    "returnedFocus": "Menüyü aç"
+  },
+  "manualRefresh": "success status observed after hydration",
+  "automaticRefresh": {
+    "baseline": {
+      "url": "https://asiye-ors-smmm.vercel.app/duyurular",
+      "checkedAt": "2026-12-01T12:54:14.647Z",
+      "fetched": [
+        "2026-12-01T12:53:36.122Z",
+        "2026-12-01T12:53:36.164Z"
+      ],
+      "states": [
+        "available",
+        "available"
+      ],
+      "sgkSelected": true,
+      "cards": 10,
+      "visibility": "visible"
+    },
+    "observed": {
+      "url": "https://asiye-ors-smmm.vercel.app/duyurular",
+      "checkedAt": "2026-12-01T12:58:37.351Z",
+      "fetched": [
+        "2026-12-01T12:58:37.351Z",
+        "2026-12-01T12:58:37.101Z"
+      ],
+      "states": [
+        "available",
+        "available"
+      ],
+      "sgkSelected": true,
+      "cards": 10,
+      "visibility": "visible"
+    },
+    "pollAdvanced": true,
+    "sourceAdvancementMs": [
+      301229,
+      300937
+    ],
+    "filterPreserved": true,
+    "interveningNavigationOrManualRefresh": false,
+    "consoleErrorsAndWarnings": []
+  },
+  "screenshots": "Browser viewport screenshot inspected inline; no disk image path claimed."
+}

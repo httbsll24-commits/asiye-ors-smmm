@@ -1,0 +1,22 @@
+{
+  "deployment": "dpl_FTgbAULBigPzHpF8a7HKyBjEBms7",
+  "windowStart": "2026-12-01T12:41:54.058Z",
+  "windowEnd": "2026-12-01T12:56:54.058Z",
+  "errorCount": 1,
+  "event": {
+    "time": "2026-12-01T12:55:46.622Z",
+    "method": "GET",
+    "path": "/",
+    "error": "TypeError: fetch failed",
+    "cause": "write ECONNRESET",
+    "runtime": "nodejs24.x"
+  },
+  "provider": "Cannot be determined from the captured log",
+  "followUp": {
+    "at": "2026-12-01T12:57:42Z",
+    "homeStatus": 200,
+    "ratesStatus": "available",
+    "rateFallbackShown": false
+  },
+  "interpretation": "A transient network error was logged; the site remained available. No claim of zero runtime errors."
+}

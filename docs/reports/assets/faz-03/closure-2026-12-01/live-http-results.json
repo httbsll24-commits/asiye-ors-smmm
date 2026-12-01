@@ -1,0 +1,154 @@
+{
+  "checkedAt": "2026-12-01T12:55:55.7323604Z",
+  "commit": "ee255c8faaa9fccae99e70a6c2c56ea514753281",
+  "deployment": "dpl_FTgbAULBigPzHpF8a7HKyBjEBms7",
+  "target": "production",
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/neden-biz",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/neden-biz",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/bilgi-merkezi",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/iletisim",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/iletisim",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/duyurular",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/duyurular",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/hakkimizda",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hakkimizda",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/hizmetler",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/sikca-sorulan-sorular",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/sikca-sorulan-sorular",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    },
+    {
+      "path": "/hizmetler/genel-muhasebe",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/genel-muhasebe",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/hizmetler/defter-tutma",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/defter-tutma",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/hizmetler/beyanname-islemleri",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/beyanname-islemleri",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/hizmetler/vergi-surecleri",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/vergi-surecleri",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/hizmetler/sirket-islemleri",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/sirket-islemleri",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/hizmetler/e-donusum",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/hizmetler/e-donusum",
+      "robots": "index, follow",
+      "updatedServiceCopy": true
+    },
+    {
+      "path": "/vergi-takvimi",
+      "status": 200,
+      "h1Count": 1,
+      "canonical": "https://asiye-ors-smmm.vercel.app/vergi-takvimi",
+      "robots": "index, follow",
+      "updatedServiceCopy": null
+    }
+  ],
+  "api": {
+    "status": 200,
+    "cacheControl": "no-store, max-age=0",
+    "count": 30,
+    "sources": [
+      {
+        "id": "gib",
+        "label": "Gelir İdaresi Başkanlığı",
+        "url": "https://www.gib.gov.tr/duyuru-arsivi/guncel",
+        "status": "available",
+        "checkedAt": "2026-12-01T12:53:36.122Z",
+        "fetchedAt": "2026-12-01T12:53:36.122Z",
+        "itemCount": 20
+      },
+      {
+        "id": "sgk",
+        "label": "Sosyal Güvenlik Kurumu",
+        "url": "https://www.sgk.gov.tr/duyuru",
+        "status": "available",
+        "checkedAt": "2026-12-01T12:53:36.164Z",
+        "fetchedAt": "2026-12-01T12:53:36.164Z",
+        "itemCount": 10
+      }
+    ],
+    "refreshAfterSeconds": 300
+  }
+}

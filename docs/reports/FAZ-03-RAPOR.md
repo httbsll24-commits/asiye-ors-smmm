@@ -1,12 +1,96 @@
-# FAZ 3 — GELİŞTİRME VE TEST RAPORU
+# FAZ 3 — FAZ SONU RAPORU
+
+Güncelleme: **1 Aralık 2026 — Europe/Istanbul**
+
+Durum: **ONAY BEKLİYOR — FAZ 3 GELİŞTİRMESİ VE SON DOĞRULAMALAR TAMAMLANDI**
+
+Kullanıcı mevcut eksiklerin yeni özellik eklenmeden tamamlanmasını istedi. Bu rapor kurumsal/hizmet/SSS sayfalarıyla mevcut faza açıkça alınmış ana sayfa, menü, TCMB/takvim, WhatsApp, resmî duyuru ve yayın işlerini kapsar. Son doğrulamalar tamamlandı; Faz 3 ONAY BEKLİYOR durumunda duruldu. Faz 4'e geçiş verilmedi.
+
+## 1. Tamamlanan görevler
+
+- Kurumsal, altı teyitli hizmetin liste/detayı ve ayrı SSS sayfası; ortak breadcrumb, metadata ve güvenli404 davranışı hazır.
+- Ana sayfa kısa genel bakışa indirildi. Neden Biz, Bilgi Merkezi, Duyurular ve İletişim gerçek rotaları açılır; tam SSS/süreç/takvim/form ana sayfada yinelenmez.
+- Telefon hamburger menüsü, masaüstü navigasyonu, yapışkan başlık, mavi/altın tasarımı ve belirgin hover/odak davranışları uygulandı.
+- TCMB tarihli kur şeridi, geçmiş kayıtları gizleyen GİB vergi takvimi ve yaklaşan/son gün durumları mevcut.
+- Mevcut telefona WhatsApp mesaj taslağı açan form hazır; son gönderim ziyaretçidedir.
+- GİB/SGK resmî duyuru adaptörleri, kaynak filtreleri, manuel/otomatik kontrol ve sınırlı son başarılı veri davranışı uygulandı. Son otomatik kontrol akışı düzeltildi ve gerçek tarayıcı çevrimiyle doğrulandı.
+- K4 ile teyitli altı başlığın genel tanıtım, uygunluk, kapsamı konuşma soruları, ilk görüşmeye hazırlık, ilgili mevcut SSS başvuruları K6 editoryal tamamlama yetkisiyle koda uygulandı. Yeni özel alt hizmet veya sabit prosedür onayı türetilmedi.
+- GitHub/Vercel bağlantısı ve mevcut yayın doğrulandı. Güncel kaynak/deployment için tek başvuru [yayın raporudur](GITHUB-VERCEL-YAYIN-RAPORU.md);1 Aralık son kapanış kaynağı GitHub ve Vercel production üzerinde doğrulandı.
+
+## 2. Oluşturulan ve değiştirilen dosyalar
+
+Son1 Aralık kapanış uygulaması:
+
+| Dosya | Değişiklik |
+| --- | --- |
+| `src/content/services.ts` | Altı teyitli hizmet için güvenli genel metinler ve görüşmeye hazırlık soruları |
+| `src/components/content/service-content.tsx` | Hizmet içeriği sunumunun bu genel metinlere uygunluğu |
+| `src/components/announcements/announcements-feed.tsx` | Son otomatik veri kontrol akışı düzeltmesi |
+| `tests/content.test.ts` | Gerçek genel hizmet içeriği beklentileri |
+| [SERVICE_CONTENT_REVIEW.md](../SERVICE_CONTENT_REVIEW.md) | Uygulanan altı başlığın editoryal kaydı ve K4/K6 sınırı |
+| [BUSINESS_PROFILE.md](../BUSINESS_PROFILE.md) | K6 mevcut eksikleri tamamlama yetkisi; K7 satın alınmamış özel domain/Vercel URL durumu |
+| `README.md`, `PROJECT_PLAN.md`, bu rapor, [revizyon raporu](FAZ-03-ANASAYFA-DUYURU-REVIZYON.md), [yayın raporu](GITHUB-VERCEL-YAYIN-RAPORU.md), [1 Aralık durum raporu](FAZ-03-DURUM-2026-12-01.md) | Tarihli kapanış/güncel referans ve gerçek test sonuçları |
+
+Fazın önceki dosya listeleri ve30 Kasım ana sayfa/duyuru kaynakları aşağıdaki tarihsel kayıtlarda ve ilgili revizyon raporundadır. Eski JSON kanıtları yeniden etiketlenmez; yeni gözlem ayrı tarihli kanıt olarak kaydedilir.
+
+## 3. Yapılan geliştirmeler
+
+Her menü hedefi amacına uygun ayrı sayfaya götürür; ana sayfa kısa tanıtım ve yönlendirme sunar. Teyitli altı hizmetin ayrıntıları genel görüşme/hazırlık dilindedir. K4 hizmet başlığı onayı18 Kasım, K2 telefon/adres teyidi28 Ekim, K5 WhatsApp kullanım onayı19 Kasım olarak korunur. K6 yeni alt hizmet teyidi değildir.
+
+Duyurularda kaynağa göre bağımsız durum, yayın/son kontrol/son başarı tarihi ve24 saatle sınırlı eski veri vardır. Sunucu önbelleği300s, hata tekrarı60s; görünür açık sayfa otomatik ve odak dönüşü kontrol eder. Son kontrol akışı canlı tarayıcıda beklenerek doğrulandı; kaynak alım zamanları GİB 301229ms, SGK 300937ms ilerledi, SGK seçimi ve 10 kart korundu.
+
+K7'ye göre `asiyeorssmm.com.tr` henüz satın alınmamıştır. Güncel yayın `https://asiye-ors-smmm.vercel.app` adresindedir. DNS NXDOMAIN ve Vercel domain404/misconfigured sonucu bağımsız tescil/sahiplik doğrulaması sayılmaz. Domain satın alma veya DNS değişikliği yapılmadı; ileride istenirse ayrıca ele alınır, mevcut faz kapanışının ön koşulu değildir.
+
+## 4. Test sonuçları
+
+| Kontrol | Gerçek son durum |
+| --- | --- |
+|1 Aralık kapanış kaynaklarında birim testleri | **82/82 geçti** |
+|1 Aralık tam lint | Exit 0 |
+|1 Aralık production build | Exit 0 |
+|1 Aralık TypeScript | Ayrı komut exit 0 (12:51UTC) |
+|30 Kasım bağımlılık kontrolleri | `npm ls --depth=0` exit 0; tam/üretim audit0 açık. Bugün yeniden çalıştırılmış gibi sunulmaz |
+|30 Kasım/1 Aralık mevcut yayın sağlığı | Site/API 200; önceki canlı kanıtlar ve1 Aralık15:38 snapshot kendi tarihleriyle korunur |
+|Son kapanış kaynağının Vercel yayını | GitHub main ile eşleşen kaynak ve Vercel production READY;15 HTML rota200/tek H1/doğru canonical/index-follow, altı hizmette yeni metinler; API 200/GİB 20+SGK 10. Kimlik/kanıt yayın raporunda |
+|Son deployment runtime taraması | Tek geçici GET`/` fetch failed/ECONNRESET kaydı; sağlayıcı bilinmiyor. Ardından15 rota/API 200 ve tarihli kur verisi doğrulandı;0 runtime hata denmez. Tarih ve ayrıntı yayın raporunda |
+|Gerçek beş dakikalık otomatik kontrol | **Geçti.** Manuel/odak/navigasyon işlemi olmadan otomatik veri alımı ilerledi; GİB 301229ms/SGK 300937ms kaynak alım farkı, iki kaynak available, SGK filtresi 10 kart ve görünür belge/URL korundu; konsol hata/uyarı listeleri boş |
+|İçerik/kaynak kontrolü | Altı metinde yalnız genel tanıtım/hazırlık soruları; yeni özel alt hizmet, garanti, fiyat veya mevzuat iddiası yok. K4/K6 ve telefon/adres tarihleri korundu |
+|Son canlı responsive/klavye | Altı hizmette320/1440 px toplam12durum: taşma yok, kapsam sorusu3/hazırlık adımı 3/SSS 2–3/tek H1; ana sayfa320/375/768/1440 px üç kart ve taşma yok; mobil Enter/Escape/odağı geri verme geçti |
+
+Önceki responsive/klavye/manuel yenileme testleri tarihli raporlarda bulunur. Son otomatik yenileme ayrıca yeni gerçek çevrim kanıtıyla doğrulandı. Gerçek WhatsApp mesajı gönderilmedi.
+
+Gerçek otomatik kontrol kanıtı: baseline checkedAt `2026-12-01T12:54:14.647Z`; o anda son alımlar GİB `12:53:36.122Z`, SGK `12:53:36.164Z` idi. Sonraki otomatik checkedAt `12:58:37.351Z`; GİB alımı `12:58:37.351Z`, SGK alımı `12:58:37.101Z` oldu. Kaynak alım farkları 301229ms/300937ms. Arada manuel yenileme, odak veya navigasyon işlemi yapılmadı; SGK seçimi 10 kartla, aynı URL ve görünür belgeyle korundu. SaatlerUTC'dir (Türkiye+3). [browser-results.json](assets/faz-03/closure-2026-12-01/browser-results.json), [live-http-results.json](assets/faz-03/closure-2026-12-01/live-http-results.json) ve [runtime-review.json](assets/faz-03/closure-2026-12-01/runtime-review.json) son kanıtlardır.
+
+## 5. Karşılaşılan sorunlar ve çözümleri
+
+- Raporlarda ilk yayın kimlikleri güncelmiş gibi kalmıştı. Güncel kaynak/deployment yayında tek merkezde tutulur; tarihsel snapshot'lar kendi commit/tarihini korur.
+- Gerçek otomatik kontrol akışındaki zamanlama sorunu için son kaynak düzeltildi. Teknik kontroller ve canlı beş dakikalık çevrim gözlemi geçti; sayfa/filtre durumu korundu.
+- Son deployment'ta tek geçici ağ hatası kaydı görüldü; sağlayıcı bilinmiyor. Sonraki site/API/kur kontrolleri başarılı; “0 runtime hata” iddiası yapılmaz. Ayrıntı yayın raporunda korunur.
+- Altı başlık teyitli olmasına rağmen genel hizmet metinleri eksikti. K6 yetkisiyle görüşmeye hazırlık metinleri tamamlandı; özel alt kapsam vaadi üretilmedi.
+- Özel domain eksik zorunlu iş gibi görünüyordu. Kullanıcı satın almadığını açıkladı; mevcut Vercel yayını esas alındı ve özel domain gelecekte isteğe bağlı hedefe alındı.
+
+## 6. Eksik kalan işler
+
+Mevcut Faz 3 kapsamında geliştirme, içerik ve gerekli doğrulama eksikliği kalmadı. F3-03/F3-06/F3-15 tamamlandı. Tek geçici runtime ağ kaydı ve başarılı takip kontrolleri yukarıda/yayın raporunda sınır olarak korunur;0 runtime hata iddiası yoktur. Yeni özel alt hizmetler, e-posta/SMTP, harita ve satın alınmamış özel domain bu fazın eksik zorunlu işi değildir. Kullanıcı faz kabulü ve Faz 4 geçiş onayı beklenir. Sonuç belgesinin Git commit'i uygulama kodunu değiştirmez; kanıt alınan kod/deployment kimliği yayın raporunda ayrı tutulur.
+
+## 7. Bir sonraki fazda yapılacaklar
+
+Faz 4–7 genel kapsamları başlatılmadı. Kullanıcı Faz 3 son raporunu kabul edip açık geçiş onayı verirse sıradaki Faz 4'ün kalan blog/içerik kapsamı ele alınır. Önceden dar yetkiyle biten duyuru/takvim/kur/WhatsApp/yayın yeniden eksik sayılmaz. Onay beklerken yeni faz kodu, dosyası veya paketi oluşturulmaz.
+
+Çalışma durduruldu. **“Faz 3 tamamlandı. Rapor hazırlandı. Faz 4'e geçmemi onaylıyor musunuz?”**
+
+## Önceki tarihli ara raporlar — arşiv
+
+Aşağıdaki kayıtlar18–30Kasım kaynaklarını ve o tarihteki durumları korur. Buradaki DEVAM EDİYOR/açık görev/test ifadeleri1Aralık kapanışının güncel durumu yerine kullanılmaz. Eski test/commit/deployment gözlemleri yeni sürümün kanıtına dönüştürülmez.
+
 
 ## Ana sayfa ve resmî duyuru revizyonu — 30 Kasım 2026
 
 **Durum: F3-15 UYGULANDI — FAZ 3 KAPANMADI.** Ana sayfa hero/kur şeridi, en çok üç hizmet özeti, tek paragraflık kurumsal özet, en çok üç duyuru ve iletişim çağrısına indirildi. Uzun SSS, süreç, tam takvim ve form kendi sayfalarındadır; `/neden-biz`, `/bilgi-merkezi`, `/duyurular` ve `/iletisim` gerçek menü hedefleri oldu. GİB/SGK kaynak adaptörleri, 5 dakikalık sunucu önbelleği ve açık/görünür sayfada periyodik/odak dönüşü kontrolü uygulanır. Son başarılı kopya 24 saatle sınırlı; kaynaklar bağımsız hata/güncellik durumları gösterir. Bu dar kullanıcı talimatı genel Faz 4/Faz 5 geçişi değildir.
 
-Son kaynakta **82/82 test** geçti. İlk ve tekrar tip/lint/build, gerçek kaynakta GİB20+SGK10, 8 rotada HTTP200/tekH1, sekiz genişlikte ana sayfa, dört yeni sayfada320/1440görünüm, filtre/manuel yenileme ve telefon menüsü/klavye kontrolleri geçti. Son incelemede API tamamen kesildiğinde 24 saatten eski tarayıcı kopyasının kaldırılması ve eski API hata durumunun korunması için üç ek test/düzeltme yapıldı; bu son ek sonrası lint/build tekrarı sürüyor. Gerçek beş dakikalık periyot gözlemi henüz tamamlanmadı. [30 Kasım revizyon raporu](FAZ-03-ANASAYFA-DUYURU-REVIZYON.md) dosyaları, kanıtları ve sınırları tutar; eski testler bu revizyonu doğrulamaz.
+Son kaynakta **82/82 test** geçti. İlk ve tekrar tip/lint/build, gerçek kaynakta GİB20+SGK10, 8 rotada HTTP200/tekH1, sekiz genişlikte ana sayfa, dört yeni sayfada320/1440görünüm, filtre/manuel yenileme ve telefon menüsü/klavye kontrolleri geçti. Son incelemede API tamamen kesildiğinde 24 saatten eski tarayıcı kopyasının kaldırılması ve eski API hata durumunun korunması için üç ek test/düzeltme yapıldı; bu son ek sonrası tip/lint/build tekrarları da exit0 verdi. Gerçek beş dakikalık periyot gözlemi henüz tamamlanmadı. [30 Kasım revizyon raporu](FAZ-03-ANASAYFA-DUYURU-REVIZYON.md) dosyaları, kanıtları ve sınırları tutar; eski testler bu revizyonu doğrulamaz.
 
-Vercel takım erişimi çözüldü; eski `3b825ae` production READY ve `https://asiye-ors-smmm.vercel.app` HTTP200. Node.js proje ayarı24.x oldu. Bu yeni revizyonun GitHub push/deployment'ı henüz tamamlanmadı. F3-03/F3-06 içerik kabulü açık; Faz3 **DEVAM EDİYOR** kalır.
+GitHub/Vercel F3-14 tamamlandı: yeni uygulama `b8b4e6a` commit'i uzak main ile eşleşir; production `dpl_H7tR2xqKW2BC8Z6bXKk6y1qjy1fc` READY ve [canlı site](https://asiye-ors-smmm.vercel.app) HTTPS200. Node.js24.x, sekiz rota/canonical/index-follow/tekH1 ve gerçekGİB20+SGK10 API yanıtı doğrulandı. [Yayın raporu](GITHUB-VERCEL-YAYIN-RAPORU.md) tamamlandı. Özel domain bağlanmadı. F3-03/F3-06 içerik kabulü açık; Faz3 **DEVAM EDİYOR** kalır.
 ## Hero ve telefon menüsü revizyonu — 28 Kasım 2026
 
 **Durum: F3-13 TAMAMLANDI — FAZ 3 DEVAM EDİYOR.** Kullanıcının yeni isteği mevcut Faz 3'te uygulandı: hero fotoğrafı ve temsili görsel açıklaması kaldırılarak beyaz/açık mavi geçişli, ince geometrili CSS arka planı kullanıldı; başlık, metin, düğmeler, yerleşim ve bilgi paneli korundu. Telefon görünümünde (`48rem` altı) hamburger menü kararı, 18 Kasım'daki görünür yatay mobil menü tercihinin yerini alır. Eski karar ve teslim kayıtları tarihsel olarak korunur; masaüstü menüsü ve yapışkan başlık devam eder.
